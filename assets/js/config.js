@@ -1,1 +1,1 @@
-window.ATLAS_API_URL = "http://127.0.0.1:8000";
+window.ATLAS_API_URL = "https://atlas-historia-brasil.onrender.com";
