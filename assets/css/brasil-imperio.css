@@ -1,0 +1,1005 @@
+
+/* =====================================
+   ATLAS — BRASIL IMPÉRIO
+   Identidade visual editorial
+===================================== */
+
+:root {
+    --creme: #f5f0e5;
+    --creme-escuro: #eae1d0;
+    --verde: #aab5a0;
+    --verde-escuro: #53634f;
+    --amarelo: #d9bd79;
+    --terracota: #ad674e;
+    --marrom: #49372d;
+    --marrom-claro: #796354;
+    --branco: #fffdf8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--creme);
+    color: var(--marrom);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    width: 100%;
+    min-height: 78px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--creme);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--terracota);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu a {
+    font-size: 12px;
+    color: var(--marrom-claro);
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--terracota);
+}
+
+
+/* =====================================
+   CAPA
+===================================== */
+
+.capa-imperio {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 8% 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 27, 22, 0.87),
+            rgba(35, 27, 22, 0.45),
+            rgba(35, 27, 22, 0.08)
+        ),
+        url("../images/imperio-capa.jpg") center 35% / cover no-repeat;
+    color: var(--branco);
+}
+
+.capa-conteudo {
+    max-width: 650px;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--terracota);
+    margin-bottom: 17px;
+}
+
+.capa-imperio .etiqueta {
+    color: var(--amarelo);
+}
+
+.capa-conteudo h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.05;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.capa-conteudo h1 span {
+    color: var(--amarelo);
+    font-style: italic;
+}
+
+.capa-conteudo p {
+    max-width: 490px;
+    font-size: 17px;
+    color: #f1e9dc;
+    margin-bottom: 35px;
+}
+
+.botao-principal {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 23px;
+    border: 1px solid var(--amarelo);
+    color: var(--branco);
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background: var(--amarelo);
+    color: var(--marrom);
+}
+
+.botao-principal span {
+    font-size: 18px;
+}
+
+.capa-assinatura {
+    position: absolute;
+    bottom: 25px;
+    right: 7%;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #eee1cd;
+}
+
+
+/* =====================================
+   TÍTULOS E SEÇÕES
+===================================== */
+
+.numero-secao {
+    display: block;
+    color: var(--terracota);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.titulo-secao {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.titulo-secao h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.titulo-secao p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   INTRODUÇÃO
+===================================== */
+
+.introducao {
+    padding: 110px 12%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.introducao-titulo h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 4vw, 54px);
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+.introducao-texto p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.dado-historico {
+    margin-top: 30px;
+    padding: 20px 25px;
+    background: var(--verde);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.dado-historico strong {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--marrom);
+}
+
+.dado-historico span {
+    font-size: 11px;
+}
+
+
+/* =====================================
+   LINHA CRONOLÓGICA
+===================================== */
+
+.cronologia {
+    padding: 90px 8%;
+    background: var(--branco);
+}
+
+.linha-cronologica {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    position: relative;
+    gap: 15px;
+}
+
+.linha-cronologica::before {
+    content: "";
+    position: absolute;
+    top: 43px;
+    left: 4%;
+    width: 92%;
+    height: 2px;
+    background: var(--verde);
+}
+
+.evento {
+    position: relative;
+    z-index: 1;
+}
+
+.evento-data {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: var(--terracota);
+}
+
+.evento-ponto {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--verde-escuro);
+    border: 3px solid var(--branco);
+    outline: 1px solid var(--verde-escuro);
+    margin: 13px 0 22px;
+}
+
+.evento h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.evento p {
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+
+/* =====================================
+   CAPÍTULOS
+===================================== */
+
+.conteudo-imperio {
+    padding: 110px 9%;
+}
+
+.capitulo {
+    margin: 0 auto 110px;
+    max-width: 1150px;
+}
+
+.capitulo-numero {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 46px;
+    color: var(--terracota);
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.capitulo-texto h3,
+.regencia-cabecalho h3,
+.cafe-conteudo h3,
+.republica-conteudo h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.capitulo-texto p,
+.regencia-intro,
+.cafe-conteudo p,
+.republica-conteudo p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.capitulo-texto ul,
+.republica-conteudo ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.capitulo-texto li,
+.republica-conteudo li {
+    padding: 12px 0 12px 22px;
+    border-bottom: 1px solid var(--creme-escuro);
+    position: relative;
+    font-size: 13px;
+}
+
+.capitulo-texto li::before,
+.republica-conteudo li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    top: 14px;
+    font-size: 8px;
+    color: var(--terracota);
+}
+
+.capitulo-imagem {
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+}
+
+.capitulo-imagem img {
+    min-height: 420px;
+    transition: transform 0.6s;
+}
+
+.capitulo-imagem:hover img {
+    transform: scale(1.035);
+}
+
+.imagem-legenda {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 13px 17px;
+    background: rgba(48, 36, 29, 0.85);
+    color: var(--branco);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   TÓPICO 1 — INDEPENDÊNCIA
+===================================== */
+
+.capitulo-independencia {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.capitulo-independencia .capitulo-imagem {
+    min-height: 470px;
+}
+
+.capitulo-independencia .capitulo-imagem img {
+    min-height: 470px;
+}
+
+
+/* =====================================
+   TÓPICO 2 — PRIMEIRO REINADO
+===================================== */
+
+.capitulo-reinado {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.imagem-retrato {
+    max-width: 480px;
+    justify-self: end;
+    width: 100%;
+    height: 510px;
+}
+
+
+/* =====================================
+   TÓPICO 3 — REGÊNCIA
+===================================== */
+
+.capitulo-regencia {
+    background: var(--verde);
+    padding: 65px;
+    max-width: 1100px;
+}
+
+.regencia-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.regencia-cabecalho .capitulo-numero {
+    margin: 0;
+    color: var(--marrom);
+}
+
+.regencia-cabecalho .etiqueta {
+    color: var(--verde-escuro);
+    margin-bottom: 7px;
+}
+
+.regencia-cabecalho h3 {
+    margin: 0;
+}
+
+.regencia-intro {
+    max-width: 750px;
+    margin-top: 25px;
+}
+
+.revoltas-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 35px 0;
+}
+
+.revolta-card {
+    background: var(--creme);
+    padding: 23px 17px;
+    min-height: 170px;
+}
+
+.revolta-card span {
+    color: var(--terracota);
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.revolta-card h4 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
+    margin: 13px 0 8px;
+}
+
+.revolta-card p {
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+.nota-historica {
+    border-left: 3px solid var(--terracota);
+    padding: 12px 20px;
+}
+
+.nota-historica strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.nota-historica p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   TÓPICO 4 — SEGUNDO REINADO
+===================================== */
+
+.capitulo-segundo {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 70px;
+    align-items: center;
+}
+
+
+/* =====================================
+   TÓPICO 5 — CAFÉ
+===================================== */
+
+.capitulo-cafe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--creme-escuro);
+    align-items: stretch;
+}
+
+.cafe-imagem {
+    min-height: 540px;
+}
+
+.cafe-conteudo {
+    padding: 55px 45px;
+    align-self: center;
+}
+
+.cafe-destaques {
+    margin-top: 30px;
+    display: grid;
+    gap: 18px;
+}
+
+.cafe-destaques div {
+    padding-left: 18px;
+    border-left: 2px solid var(--terracota);
+    display: flex;
+    flex-direction: column;
+}
+
+.cafe-destaques strong {
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.cafe-destaques span {
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+
+/* =====================================
+   TÓPICO 6 — ABOLIÇÃO
+===================================== */
+
+.capitulo-abolicao {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.destaque-abolicao {
+    background: var(--terracota);
+    color: var(--branco);
+    padding: 20px;
+    margin-top: 25px;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+
+/* =====================================
+   TÓPICO 7 — REPÚBLICA
+===================================== */
+
+.capitulo-republica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    background: var(--marrom);
+    color: var(--branco);
+    align-items: stretch;
+}
+
+.republica-imagem {
+    min-height: 540px;
+}
+
+.republica-conteudo {
+    padding: 55px 45px;
+    align-self: center;
+}
+
+.republica-conteudo .capitulo-numero {
+    color: var(--amarelo);
+}
+
+.republica-conteudo .etiqueta {
+    color: var(--amarelo);
+}
+
+.republica-conteudo p {
+    color: #e3d9cc;
+}
+
+.republica-conteudo li {
+    border-color: rgba(255, 255, 255, 0.15);
+    color: var(--branco);
+}
+
+.frase-final {
+    margin-top: 25px;
+    font-family: Georgia, serif;
+    font-size: 18px !important;
+    color: var(--amarelo) !important;
+}
+
+
+/* =====================================
+   PERSONAGENS
+===================================== */
+
+.personagens {
+    padding: 110px 9%;
+    background: var(--branco);
+}
+
+.personagens-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.personagem {
+    background: var(--creme);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.personagem:hover {
+    transform: translateY(-6px);
+}
+
+.personagem img {
+    height: 270px;
+    object-position: center top;
+}
+
+.personagem div {
+    padding: 24px;
+}
+
+.personagem span {
+    color: var(--terracota);
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.personagem h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin: 8px 0;
+}
+
+.personagem p {
+    color: var(--marrom-claro);
+    font-size: 12px;
+}
+
+.personagem-destaque {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.personagem-destaque img {
+    height: 100%;
+    min-height: 300px;
+}
+
+.personagem-destaque div {
+    align-self: center;
+    padding: 35px;
+}
+
+.personagens-observacao {
+    max-width: 900px;
+    margin: 25px auto 0;
+    color: var(--marrom-claro);
+    font-size: 11px;
+    text-align: center;
+}
+
+
+/* =====================================
+   FONTES E REFERÊNCIAS
+===================================== */
+
+.fontes {
+    padding: 100px 12%;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 90px;
+}
+
+.fontes-texto h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.fontes-texto p {
+    color: var(--marrom-claro);
+    font-size: 13px;
+}
+
+.fontes-lista a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 19px 0;
+    border-bottom: 1px solid var(--creme-escuro);
+    transition: 0.3s;
+}
+
+.fontes-lista a:hover {
+    padding-left: 10px;
+    color: var(--terracota);
+}
+
+.fontes-lista a > span:first-child {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: var(--terracota);
+}
+
+.fontes-lista a div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.fontes-lista strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+}
+
+.fontes-lista small {
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+.seta {
+    font-size: 18px;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    padding: 55px 8%;
+    background: var(--marrom);
+    color: var(--creme);
+    text-align: center;
+}
+
+.rodape .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.rodape .logo span {
+    color: var(--amarelo);
+}
+
+.rodape p {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: #d9cabb;
+    margin-bottom: 25px;
+}
+
+.voltar-timeline {
+    display: inline-block;
+    padding: 11px 20px;
+    border: 1px solid var(--amarelo);
+    color: var(--creme);
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.voltar-timeline:hover {
+    background: var(--amarelo);
+    color: var(--marrom);
+}
+
+.rodape small {
+    display: block;
+    margin-top: 35px;
+    font-size: 10px;
+    color: #b9a99a;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .introducao {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 75px 8%;
+    }
+
+    .linha-cronologica {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 35px;
+    }
+
+    .linha-cronologica::before {
+        display: none;
+    }
+
+    .capitulo-independencia,
+    .capitulo-reinado,
+    .capitulo-segundo,
+    .capitulo-abolicao {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .revoltas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .personagens-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fontes {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .capa-imperio {
+        min-height: 540px;
+        padding: 12% 7%;
+    }
+
+    .capa-conteudo h1 {
+        font-size: 55px;
+    }
+
+    .conteudo-imperio {
+        padding: 75px 6%;
+    }
+
+    .capitulo {
+        margin-bottom: 75px;
+    }
+
+    .capitulo-independencia,
+    .capitulo-reinado,
+    .capitulo-segundo,
+    .capitulo-abolicao,
+    .capitulo-cafe,
+    .capitulo-republica {
+        grid-template-columns: 1fr;
+    }
+
+    .capitulo-reinado .capitulo-imagem {
+        order: -1;
+    }
+
+    .capitulo-imagem,
+    .capitulo-imagem img {
+        min-height: 320px;
+    }
+
+    .imagem-retrato {
+        max-width: 100%;
+        height: 350px;
+    }
+
+    .capitulo-regencia {
+        padding: 30px 20px;
+    }
+
+    .regencia-cabecalho {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .revoltas-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cafe-imagem,
+    .republica-imagem {
+        min-height: 330px;
+    }
+
+    .cafe-conteudo,
+    .republica-conteudo {
+        padding: 35px 25px;
+    }
+
+    .personagens {
+        padding: 75px 6%;
+    }
+
+    .personagens-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personagem-destaque {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+    }
+
+    .personagem-destaque img {
+        height: 280px;
+        min-height: 0;
+    }
+
+    .fontes {
+        padding: 75px 7%;
+    }
+
+    .dado-historico {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

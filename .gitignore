@@ -1,0 +1,28 @@
+
+# Ambiente virtual
+.venv/
+.venv-1/
+.venv-2/
+venv/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Configurações locais do VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

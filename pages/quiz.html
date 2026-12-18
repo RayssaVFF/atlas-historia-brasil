@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz | Atlas — História do Brasil</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/quiz.css">
+
+    <style>
+        .botao-login-inicio {
+            position: relative;
+            margin-top: 14px;
+        }
+
+        .botao-login-inicio::after {
+            content: attr(data-tooltip);
+            position: absolute;
+            left: 50%;
+            bottom: calc(100% + 10px);
+            transform: translate(-50%, 5px);
+            background: #392519;
+            color: #F5EBDD;
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: 0.2px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            z-index: 10;
+        }
+
+        .botao-login-inicio:hover::after,
+        .botao-login-inicio:focus-visible::after {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, 0);
+        }
+
+        .login-inicio-container {
+            margin-top: 22px;
+            text-align: center;
+        }
+
+        .login-inicio-container form {
+            max-width: 420px;
+            margin: 20px auto 0;
+            text-align: left;
+        }
+
+        .login-inicio-container form[hidden] {
+            display: none;
+        }
+
+        #status-login-inicio,
+        #status-cadastro-inicio {
+            margin-top: 12px;
+        }
+
+        /* Alinhamento dos botões LOGIN e CRIAR CONTA */
+        .login-inicio-container .botoes-conta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            max-width: 420px;
+            margin: 20px auto 0;
+        }
+
+        .login-inicio-container .botoes-conta button {
+            flex: 1;
+            width: 50%;
+            min-width: 0;
+            margin-top: 0;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <a href="../index.html">
+                <h2>ATLAS</h2>
+                <span>HISTÓRIA DO BRASIL</span>
+            </a>
+        </div>
+
+        <nav class="menu">
+            <a href="../index.html">Início</a>
+            <a href="timeline.html">Linha do Tempo</a>
+            <a href="personalidades.html">Personalidades</a>
+            <a href="quiz.html" class="ativo">Quiz</a>
+            <a href="usuario.html">Meu Progresso</a>
+        </nav>
+    </header>
+
+    <main class="quiz-container">
+
+        <!-- APRESENTAÇÃO E ESCOLHA DO PERÍODO -->
+        <section id="inicio-quiz" class="tela-quiz">
+
+            <span class="identidade-quiz">ATLAS · APRENDIZADO E HISTÓRIA</span>
+
+            <h1>Teste seus conhecimentos</h1>
+
+            <p class="descricao-quiz">
+                Explore diferentes períodos da história brasileira,
+                responda às questões e descubra o que você aprendeu.
+            </p>
+
+            <div class="selecao-periodo">
+                <label for="periodo">Escolha um período histórico</label>
+
+                <select id="periodo">
+                    <option value="">Selecione um período</option>
+                    <option value="Povos Originários">Povos Originários</option>
+                    <option value="Brasil Colônia">Brasil Colônia</option>
+                    <option value="Brasil Império">Brasil Império</option>
+                    <option value="Primeira República">Primeira República</option>
+                    <option value="Era Vargas">Era Vargas</option>
+                    <option value="Regime Militar">Regime Militar</option>
+                    <option value="Nova República">Nova República</option>
+                </select>
+
+                <button id="iniciar-quiz" class="botao-principal">
+                    INICIAR QUIZ
+                </button>
+
+                <div class="login-inicio-container">
+
+                    <div class="botoes-conta">
+
+                        <button
+                            type="button"
+                            id="mostrar-login-inicio"
+                            class="botao-secundario botao-login-inicio"
+                            data-tooltip="Faça login se quiser registrar seu desempenho"
+                            aria-label="Login. Faça login se quiser registrar seu desempenho">
+                            LOGIN
+                        </button>
+
+                        <button
+                            type="button"
+                            id="mostrar-cadastro-inicio"
+                            class="botao-secundario">
+                            CRIAR CONTA
+                        </button>
+
+                    </div>
+
+                    <!-- FORMULÁRIO DE LOGIN INICIAL -->
+                    <form id="form-login-inicio" class="form-conta" hidden>
+
+                        <h2>Entrar na sua conta</h2>
+
+                        <label for="email-login-inicio">E-mail</label>
+                        <input type="email" id="email-login-inicio" required>
+
+                        <label for="senha-login-inicio">Senha</label>
+                        <input type="password" id="senha-login-inicio" required>
+
+                        <button type="submit" class="botao-principal">
+                            ENTRAR
+                        </button>
+
+                        <button type="button" class="link-voltar" id="voltar-login-inicio">
+                            Voltar
+                        </button>
+
+                        <p id="erro-login-inicio" class="mensagem-erro" role="alert"></p>
+
+                    </form>
+
+                    <!-- FORMULÁRIO DE CADASTRO INICIAL -->
+                    <form id="form-cadastro-inicio" class="form-conta" hidden>
+
+                        <h2>Criar uma conta</h2>
+
+                        <label for="nome-cadastro-inicio">Nome</label>
+                        <input
+                            type="text"
+                            id="nome-cadastro-inicio"
+                            minlength="2"
+                            maxlength="100"
+                            required>
+
+                        <label for="email-cadastro-inicio">E-mail</label>
+                        <input
+                            type="email"
+                            id="email-cadastro-inicio"
+                            required>
+
+                        <label for="senha-cadastro-inicio">Senha</label>
+                        <input
+                            type="password"
+                            id="senha-cadastro-inicio"
+                            minlength="8"
+                            required>
+
+                        <button type="submit" class="botao-principal">
+                            CRIAR CONTA
+                        </button>
+
+                        <button type="button" class="link-voltar" id="voltar-cadastro-inicio">
+                            Voltar
+                        </button>
+
+                        <p id="erro-cadastro-inicio" class="mensagem-erro" role="alert"></p>
+
+                    </form>
+
+                    <p id="status-login-inicio" role="status"></p>
+                    <p id="status-cadastro-inicio" role="status"></p>
+
+                </div>
+
+                <p id="erro-inicio" class="mensagem-erro" role="alert"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUESTÕES -->
+        <section id="area-questoes" class="tela-quiz" hidden>
+
+            <div class="topo-questoes">
+                <span id="nome-periodo"></span>
+                <span id="contador-questoes"></span>
+            </div>
+
+            <div class="barra-progresso">
+                <div id="progresso-questoes"></div>
+            </div>
+
+            <article class="cartao-questao">
+
+                <span id="dificuldade-questao"></span>
+
+                <h2 id="enunciado-questao"></h2>
+
+                <div id="alternativas-questao" class="alternativas"></div>
+
+            </article>
+
+            <p id="erro-resposta" class="mensagem-erro" role="alert"></p>
+
+            <div class="navegacao-questoes">
+                <button id="questao-anterior" class="botao-secundario">
+                    VOLTAR
+                </button>
+
+                <button id="proxima-questao" class="botao-principal" disabled>
+                    PRÓXIMA QUESTÃO
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- RESULTADO -->
+        <section id="resultado-quiz" class="tela-quiz" hidden>
+
+            <span class="identidade-quiz">SEU DESEMPENHO</span>
+
+            <h1>Quiz concluído!</h1>
+
+            <div class="resumo-resultado">
+                <div>
+                    <span id="pontuacao-resultado">0%</span>
+                    <small>Aproveitamento</small>
+                </div>
+
+                <div>
+                    <span id="acertos-resultado">0/0</span>
+                    <small>Questões corretas</small>
+                </div>
+            </div>
+
+            <p id="mensagem-resultado"></p>
+
+            <div class="revisao-container">
+                <h2>Revisão das questões</h2>
+                <div id="revisao-questoes"></div>
+            </div>
+
+            <!-- SALVAMENTO OPCIONAL -->
+            <section id="area-conta" class="area-conta">
+
+                <div id="convite-conta">
+                    <h2>Guarde seu progresso</h2>
+
+                    <p>
+                        Se quiser acompanhar seu desempenho ao longo do tempo,
+                        entre na sua conta ou crie um cadastro gratuito.
+                        Seu resultado atual não será perdido.
+                    </p>
+
+                    <div class="botoes-conta">
+                        <button id="mostrar-login" class="botao-principal">
+                            ENTRAR
+                        </button>
+
+                        <button id="mostrar-cadastro" class="botao-secundario">
+                            CRIAR CONTA
+                        </button>
+                    </div>
+                </div>
+
+                <form id="form-login" class="form-conta" hidden>
+                    <h2>Entrar na sua conta</h2>
+
+                    <label for="email-login">E-mail</label>
+                    <input type="email" id="email-login" required>
+
+                    <label for="senha-login">Senha</label>
+                    <input type="password" id="senha-login" required>
+
+                    <button type="submit" class="botao-principal">
+                        ENTRAR E SALVAR RESULTADO
+                    </button>
+
+                    <button type="button" class="link-voltar" id="voltar-login">
+                        Voltar
+                    </button>
+
+                    <p id="erro-login" class="mensagem-erro" role="alert"></p>
+                </form>
+
+                <form id="form-cadastro" class="form-conta" hidden>
+                    <h2>Criar uma conta</h2>
+
+                    <label for="nome-cadastro">Nome</label>
+                    <input type="text" id="nome-cadastro" minlength="2" maxlength="100" required>
+
+                    <label for="email-cadastro">E-mail</label>
+                    <input type="email" id="email-cadastro" required>
+
+                    <label for="senha-cadastro">Senha</label>
+                    <input type="password" id="senha-cadastro" minlength="8" required>
+
+                    <button type="submit" class="botao-principal">
+                        CADASTRAR E SALVAR RESULTADO
+                    </button>
+
+                    <button type="button" class="link-voltar" id="voltar-cadastro">
+                        Voltar
+                    </button>
+
+                    <p id="erro-cadastro" class="mensagem-erro" role="alert"></p>
+                </form>
+
+                <p id="status-salvamento" role="status"></p>
+
+                <a
+                    id="link-meu-progresso"
+                    class="botao-principal botao-progresso"
+                    href="usuario.html"
+                    hidden
+                >
+                    ACESSAR MEU PROGRESSO
+                </a>
+
+            </section>
+
+            <button id="novo-quiz" class="botao-secundario botao-novo">
+                REFAZER QUIZ
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape"></footer>
+
+    <script src="../assets/js/quiz.js"></script>
+
+</body>
+</html>

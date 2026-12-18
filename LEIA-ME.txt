@@ -1,0 +1,31 @@
+ATLAS — ATUALIZAÇÃO DO QUIZ E MEU PROGRESSO
+
+Este pacote contém os arquivos completos atualizados.
+
+COMO APLICAR
+1. Faça uma cópia da pasta atual do projeto como segurança.
+2. Abra a pasta raiz atlas-historia-brasil.
+3. Extraia este ZIP dentro dessa pasta.
+4. Quando o Windows perguntar, escolha substituir os arquivos com o mesmo nome.
+5. Não extraia dentro da pasta pages ou assets: extraia na raiz do projeto.
+
+ARQUIVOS INCLUÍDOS
+- pages/quiz.html
+- pages/usuario.html
+- assets/css/quiz.css
+- assets/css/usuario.css
+- assets/js/quiz.js
+- assets/js/usuario.js
+
+Nenhum banco de dados, arquivo .env, backend ou ambiente virtual é substituído.
+
+TESTES ESTÁTICOS REALIZADOS
+- JavaScript: node --check nos dois scripts.
+- Python: compileall no backend.
+- API: importação do FastAPI e conferência das rotas.
+- HTML: verificação de IDs duplicados e caminhos locais dos arquivos CSS/JS e links nas páginas alteradas.
+
+Depois de aplicar, inicie a API com:
+uvicorn backend.app.main:app --reload
+
+Abra o site pelo Live Server e teste o fluxo descrito na conversa.

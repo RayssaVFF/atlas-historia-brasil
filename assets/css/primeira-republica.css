@@ -1,0 +1,1058 @@
+
+/* =========================================
+   ATLAS — PRIMEIRA REPÚBLICA
+   Identidade visual editorial
+========================================= */
+
+:root {
+    --creme: #f5f0e5;
+    --creme-escuro: #e9dfcd;
+    --verde: #aab5a0;
+    --verde-escuro: #53634f;
+    --amarelo: #d9bd79;
+    --terracota: #ad674e;
+    --marrom: #49372d;
+    --marrom-claro: #796354;
+    --branco: #fffdf8;
+    --preto-foto: #292722;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--creme);
+    color: var(--marrom);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* =========================================
+   CABEÇALHO — IDENTIDADE ATLAS
+========================================= */
+
+.cabecalho-republica {
+    min-height: 85px;
+    padding: 14px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--creme);
+}
+
+.logo-republica {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1.1;
+}
+
+.logo-titulo {
+    color: var(--marrom);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo-republica small {
+    margin-top: 5px;
+    color: var(--verde-escuro);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.menu-republica {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+}
+
+.menu-republica a {
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 12px;
+    transition: color .3s;
+}
+
+.menu-republica a:hover {
+    color: var(--terracota);
+}
+
+/* =========================================
+   CAPA
+========================================= */
+
+.capa-republica {
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 10%;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 32, 27, .78),
+            rgba(35, 32, 27, .30)
+        ),
+        url("../images/republica-capa.jpg")
+        center 40% / cover no-repeat;
+
+    color: var(--branco);
+}
+
+.capa-conteudo {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+}
+
+.capa-data {
+    display: block;
+    color: var(--amarelo);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.capa-conteudo h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.capa-conteudo p {
+    max-width: 580px;
+    color: #e9e0d2;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.botao-republica {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--amarelo);
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.botao-republica:hover {
+    background: var(--branco);
+    transform: translateY(-3px);
+}
+
+.capa-numero {
+    position: absolute;
+    right: 8%;
+    bottom: 15px;
+    color: rgba(255,255,255,.2);
+    font-family: Georgia, serif;
+    font-size: 150px;
+}
+
+.capa-legenda {
+    position: absolute;
+    bottom: 28px;
+    left: 10%;
+    color: #e5d9c8;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   INTRODUÇÃO / MANCHETE
+========================================= */
+
+.manchete-abertura {
+    padding: 95px 10%;
+    display: grid;
+    grid-template-columns: .25fr 1.6fr .55fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.manchete-lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 10px;
+    color: var(--terracota);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    writing-mode: vertical-rl;
+}
+
+.etiqueta-editorial {
+    display: inline-block;
+    color: var(--terracota);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.manchete-principal {
+    border-left: 3px solid var(--terracota);
+    padding-left: 35px;
+}
+
+.manchete-principal h2 {
+    max-width: 800px;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 49px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.manchete-principal p {
+    max-width: 760px;
+    color: var(--marrom-claro);
+    font-size: 15px;
+}
+
+.manchete-assinatura {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #c9bba6;
+    color: var(--marrom-claro);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.manchete-dado {
+    background: var(--verde);
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.manchete-dado strong {
+    font-family: Georgia, serif;
+    font-size: 78px;
+    line-height: 1.1;
+    color: var(--verde-escuro);
+}
+
+.manchete-dado span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.manchete-dado small {
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* =========================================
+   CRONOLOGIA
+========================================= */
+
+.cronologia-republica {
+    padding: 90px 10%;
+    background: var(--creme-escuro);
+}
+
+.titulo-editorial {
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.titulo-editorial h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.titulo-editorial p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+}
+
+.cronologia-lista {
+    border-left: 2px solid var(--terracota);
+    margin-left: 12px;
+}
+
+.cronologia-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 30px;
+    padding: 0 0 32px 30px;
+    position: relative;
+}
+
+.cronologia-item::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: -7px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--terracota);
+}
+
+.cronologia-ano {
+    font-family: Georgia, serif;
+    color: var(--terracota);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.cronologia-item h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.cronologia-item p {
+    color: var(--marrom-claro);
+    font-size: 13px;
+}
+
+/* =========================================
+   MATÉRIAS — TÓPICOS 1 E 2
+========================================= */
+
+.materia {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.materia-imagem {
+    position: relative;
+    min-height: 390px;
+    overflow: hidden;
+    background: var(--creme-escuro);
+}
+
+.materia-imagem img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform .5s;
+}
+
+.materia-imagem:hover img {
+    transform: scale(1.04);
+}
+
+.legenda-imagem {
+    display: block;
+    padding: 12px 15px;
+    background: var(--creme-escuro);
+    color: var(--marrom-claro);
+    font-size: 10px;
+    letter-spacing: .5px;
+}
+
+.numero-materia {
+    display: block;
+    color: var(--terracota);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.materia-texto h2,
+.oligarquias h2,
+.economia-conteudo h2,
+.revoltas-cabecalho h2,
+.cultura-texto h2,
+.crise-conteudo h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.materia-texto p,
+.economia-conteudo p,
+.cultura-texto p,
+.crise-conteudo p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.caixa-informativa {
+    margin-top: 28px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background: var(--verde);
+}
+
+.caixa-informativa strong {
+    color: var(--verde-escuro);
+    font-family: Georgia, serif;
+    font-size: 29px;
+}
+
+.caixa-informativa span {
+    font-size: 12px;
+}
+
+.materia-invertida {
+    background: var(--creme-escuro);
+}
+
+.mini-personagens {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mini-personagens div {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    background: var(--branco);
+}
+
+.mini-personagens strong {
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.mini-personagens span {
+    font-size: 11px;
+    color: var(--terracota);
+}
+
+/* =========================================
+   TÓPICO 3 — OLIGARQUIAS
+========================================= */
+
+.oligarquias {
+    padding: 100px 10%;
+    background: var(--verde);
+}
+
+.oligarquias-cabecalho {
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.oligarquias-cabecalho p {
+    color: #455241;
+    font-size: 14px;
+}
+
+.oligarquias-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: stretch;
+}
+
+.oligarquias-imagem {
+    min-height: 390px;
+    overflow: hidden;
+}
+
+.oligarquias-imagem img {
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.oligarquias-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.oligarquias-infos article {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: var(--creme);
+}
+
+.oligarquias-infos article > span {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: var(--terracota);
+}
+
+.oligarquias-infos h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.oligarquias-infos p {
+    font-size: 12px;
+    color: var(--marrom-claro);
+}
+
+.nota-editorial {
+    margin-top: 35px;
+    padding: 18px 22px;
+    background: rgba(255,255,255,.35);
+    border-left: 3px solid var(--verde-escuro);
+    font-size: 12px;
+    color: #455241;
+}
+
+/* =========================================
+   TÓPICO 4 — ECONOMIA
+========================================= */
+
+.economia-republica {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    gap: 55px;
+    align-items: center;
+    background: var(--creme-escuro);
+}
+
+.economia-imagem img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.economia-destaques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.economia-destaques div {
+    padding: 16px 12px;
+    background: var(--branco);
+    display: flex;
+    flex-direction: column;
+}
+
+.economia-destaques strong {
+    font-size: 12px;
+    color: var(--terracota);
+    letter-spacing: 1px;
+}
+
+.economia-destaques span {
+    margin-top: 7px;
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+/* =========================================
+   TÓPICO 5 — REVOLTAS
+========================================= */
+
+.revoltas-republica {
+    padding: 100px 10%;
+}
+
+.revoltas-cabecalho {
+    max-width: 800px;
+    margin-bottom: 35px;
+}
+
+.revoltas-cabecalho p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+}
+
+.revoltas-imagem {
+    height: 360px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.revoltas-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.revoltas-grade {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.revoltas-grade article {
+    padding: 23px 18px;
+    background: var(--creme-escuro);
+    border-top: 4px solid var(--terracota);
+}
+
+.revoltas-grade span {
+    font-size: 10px;
+    color: var(--terracota);
+    font-weight: 800;
+}
+
+.revoltas-grade h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 13px 0 8px;
+}
+
+.revoltas-grade p {
+    color: var(--marrom-claro);
+    font-size: 12px;
+}
+
+/* =========================================
+   TÓPICO 6 — CULTURA
+========================================= */
+
+.cultura-republica {
+    padding: 100px 10%;
+    background: var(--amarelo);
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.cultura-texto p {
+    color: #5d4d37;
+}
+
+.cultura-imagem img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.cultura-imagem .legenda-imagem {
+    background: rgba(255,255,255,.45);
+}
+
+.cultura-destaque {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    margin-top: 30px;
+    padding: 22px;
+    background: rgba(255,255,255,.55);
+}
+
+.cultura-destaque > strong {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: var(--terracota);
+}
+
+.cultura-destaque h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.cultura-destaque p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =========================================
+   TÓPICO 7 — CRISE
+========================================= */
+
+.crise-republica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--marrom);
+    color: var(--branco);
+}
+
+.crise-imagem {
+    min-height: 520px;
+}
+
+.crise-imagem img {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.crise-conteudo {
+    padding: 85px 12%;
+}
+
+.crise-conteudo h2 {
+    color: var(--branco);
+}
+
+.crise-conteudo p {
+    color: #e2d7c9;
+}
+
+.crise-conteudo .numero-materia {
+    color: var(--amarelo);
+}
+
+.fim-republica {
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--amarelo);
+}
+
+.fim-republica strong {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: var(--amarelo);
+}
+
+.fim-republica span {
+    font-size: 12px;
+}
+
+/* =========================================
+   PERSONAGENS HISTÓRICOS
+========================================= */
+
+.personagens-republica {
+    padding: 100px 10%;
+}
+
+.personagens-grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.personagem {
+    background: var(--branco);
+    overflow: hidden;
+    transition: transform .3s;
+}
+
+.personagem:hover {
+    transform: translateY(-5px);
+}
+
+.personagem img {
+    width: 100%;
+    height: 230px;
+    display: block;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.personagem div {
+    padding: 20px;
+}
+
+.personagem div > span {
+    color: var(--terracota);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.personagem h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.personagem p {
+    color: var(--marrom-claro);
+    font-size: 12px;
+}
+
+.aviso-imagens {
+    margin-top: 25px;
+    font-size: 11px;
+    color: var(--marrom-claro);
+}
+
+/* =========================================
+   FONTES E REFERÊNCIAS
+========================================= */
+
+.fontes-republica {
+    padding: 85px 10%;
+    background: var(--creme-escuro);
+}
+
+.fontes-cabecalho {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.fontes-cabecalho h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.fontes-cabecalho p {
+    font-size: 13px;
+    color: var(--marrom-claro);
+}
+
+.fontes-lista {
+    border-top: 1px solid #c9bba6;
+}
+
+.fontes-lista a {
+    display: grid;
+    grid-template-columns: 50px 1fr 30px;
+    gap: 15px;
+    align-items: center;
+    padding: 20px 10px;
+    border-bottom: 1px solid #c9bba6;
+    color: var(--marrom);
+    text-decoration: none;
+    transition: background .3s;
+}
+
+.fontes-lista a:hover {
+    background: rgba(255,255,255,.45);
+}
+
+.fontes-lista a > span {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: var(--terracota);
+}
+
+.fontes-lista strong,
+.fontes-lista small {
+    display: block;
+}
+
+.fontes-lista strong {
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.fontes-lista small {
+    color: var(--marrom-claro);
+    font-size: 11px;
+}
+
+.fontes-lista b {
+    color: var(--terracota);
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape-republica {
+    padding: 45px 10%;
+    text-align: center;
+    background: var(--marrom);
+    color: var(--branco);
+}
+
+.rodape-republica a {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--amarelo);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.rodape-republica p {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.rodape-republica span {
+    display: block;
+    margin-top: 8px;
+    color: #d8cabb;
+    font-size: 11px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 950px) {
+
+    .manchete-abertura {
+        grid-template-columns: .15fr 1fr;
+    }
+
+    .manchete-dado {
+        grid-column: 2;
+        max-width: 250px;
+    }
+
+    .materia,
+    .economia-republica,
+    .cultura-republica {
+        gap: 35px;
+    }
+
+    .revoltas-grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .personagens-grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .cabecalho-republica {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .menu-republica {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .capa-republica {
+        min-height: 500px;
+        padding: 90px 7%;
+    }
+
+    .capa-conteudo h1 {
+        font-size: 48px;
+    }
+
+    .capa-numero {
+        font-size: 95px;
+    }
+
+    .manchete-abertura {
+        padding: 65px 7%;
+        grid-template-columns: 1fr;
+    }
+
+    .manchete-lateral {
+        writing-mode: initial;
+        flex-direction: row;
+    }
+
+    .manchete-principal {
+        padding-left: 20px;
+    }
+
+    .manchete-dado {
+        grid-column: auto;
+    }
+
+    .cronologia-republica,
+    .materia,
+    .oligarquias,
+    .economia-republica,
+    .revoltas-republica,
+    .cultura-republica,
+    .personagens-republica,
+    .fontes-republica {
+        padding: 65px 7%;
+    }
+
+    .cronologia-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding-left: 22px;
+    }
+
+    .materia,
+    .oligarquias-layout,
+    .economia-republica,
+    .cultura-republica,
+    .crise-republica {
+        grid-template-columns: 1fr;
+    }
+
+    .materia-imagem img {
+        height: 300px;
+    }
+
+    .oligarquias-imagem img {
+        min-height: 280px;
+    }
+
+    .economia-imagem img,
+    .cultura-imagem img {
+        height: 300px;
+    }
+
+    .revoltas-imagem {
+        height: 250px;
+    }
+
+    .crise-imagem,
+    .crise-imagem img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .crise-conteudo {
+        padding: 65px 7%;
+    }
+
+    .economia-destaques {
+        grid-template-columns: 1fr;
+    }
+
+    .personagens-grade {
+        grid-template-columns: 1fr;
+    }
+
+    .mini-personagens {
+        grid-template-columns: 1fr;
+    }
+
+    .revoltas-grade {
+        grid-template-columns: 1fr;
+    }
+
+    .fontes-cabecalho h2 {
+        font-size: 32px;
+    }
+
+}

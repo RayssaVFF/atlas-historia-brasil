@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personalidades Brasileiras | Atlas</title>
+
+    <link rel="stylesheet" href="../assets/css/personalidades.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header class="topo">
+        <a href="../index.html" class="logo">
+            <span>ATLAS</span>
+            <small>História do Brasil</small>
+        </a>
+
+        <nav class="menu">
+            <a href="../index.html">Início</a>
+            <a href="timeline.html">Linha do Tempo</a>
+            <a href="personalidades.html" class="ativo">Personalidades</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CAPA -->
+        <section class="capa">
+            <div class="capa-conteudo">
+                <span class="sobretitulo">Atlas • Memória e História</span>
+
+                <h1>Personalidades<br>Brasileiras</h1>
+
+                <p>
+                    Pessoas que desafiaram seu tempo, transformaram a sociedade
+                    e ajudaram a construir os caminhos do Brasil.
+                </p>
+
+                <a href="#acervo" class="botao">Conhecer personalidades</a>
+            </div>
+        </section>
+
+        <!-- INTRODUÇÃO -->
+        <section class="introducao" id="acervo">
+            <span class="marcador">PERSONAGENS DA NOSSA HISTÓRIA</span>
+
+            <h2>Vidas que marcaram épocas</h2>
+
+            <p>
+                A história de um país também é construída por pessoas.
+                Indígenas, líderes políticos, artistas, educadores e ativistas
+                participaram de transformações que atravessaram gerações.
+                Conheça algumas dessas trajetórias organizadas por períodos
+                da História do Brasil.
+            </p>
+        </section>
+
+        <!-- NAVEGAÇÃO POR PERÍODOS -->
+        <section class="navegacao-periodos">
+            <div class="navegacao-titulo">
+                <span class="marcador">EXPLORE O ACERVO</span>
+                <h2>Escolha um período histórico</h2>
+            </div>
+
+            <div class="filtros">
+                <button class="filtro ativo" data-filtro="todos">Todos</button>
+                <button class="filtro" data-filtro="origens">Povos Originários e Colônia</button>
+                <button class="filtro" data-filtro="imperio">Independência e Império</button>
+                <button class="filtro" data-filtro="primeira">Primeira República e Era Vargas</button>
+                <button class="filtro" data-filtro="populista">República Populista</button>
+                <button class="filtro" data-filtro="militar">Regime Militar e Redemocratização</button>
+                <button class="filtro" data-filtro="contemporaneo">Brasil Contemporâneo</button>
+            </div>
+        </section>
+
+        <!-- ACERVO DE PERSONALIDADES -->
+        <section class="acervo">
+
+            <div class="periodo" data-periodo="origens">
+                <div class="periodo-cabecalho">
+                    <span>01 • SÉCULOS XVI–XVIII</span>
+                    <h2>Povos Originários e Brasil Colônia</h2>
+                    <p>Resistência, organização e luta diante da colonização.</p>
+                </div>
+                <div class="grade-cards" id="cards-origens"></div>
+            </div>
+
+            <div class="periodo" data-periodo="imperio">
+                <div class="periodo-cabecalho">
+                    <span>02 • 1822–1889</span>
+                    <h2>Independência e Brasil Império</h2>
+                    <p>Personagens da construção do Estado brasileiro e das lutas por liberdade.</p>
+                </div>
+                <div class="grade-cards" id="cards-imperio"></div>
+            </div>
+
+            <div class="periodo" data-periodo="primeira">
+                <div class="periodo-cabecalho">
+                    <span>03 • 1889–1945</span>
+                    <h2>Primeira República e Era Vargas</h2>
+                    <p>Conflitos políticos, movimentos sociais e transformações culturais.</p>
+                </div>
+                <div class="grade-cards" id="cards-primeira"></div>
+            </div>
+
+            <div class="periodo" data-periodo="populista">
+                <div class="periodo-cabecalho">
+                    <span>04 • 1946–1964</span>
+                    <h2>República Populista</h2>
+                    <p>Desenvolvimento, disputas políticas e mudanças sociais.</p>
+                </div>
+                <div class="grade-cards" id="cards-populista"></div>
+            </div>
+
+            <div class="periodo" data-periodo="militar">
+                <div class="periodo-cabecalho">
+                    <span>05 • 1964–1985</span>
+                    <h2>Regime Militar e Redemocratização</h2>
+                    <p>Resistência, defesa dos direitos humanos e mobilização democrática.</p>
+                </div>
+                <div class="grade-cards" id="cards-militar"></div>
+            </div>
+
+            <div class="periodo" data-periodo="contemporaneo">
+                <div class="periodo-cabecalho">
+                    <span>06 • 1985–ATUALIDADE</span>
+                    <h2>Brasil Contemporâneo</h2>
+                    <p>Vozes que seguem influenciando a sociedade brasileira.</p>
+                </div>
+                <div class="grade-cards" id="cards-contemporaneo"></div>
+            </div>
+
+        </section>
+
+        <!-- MENSAGEM FINAL -->
+        <section class="mensagem-final">
+            <span class="marcador">ATLAS • HISTÓRIA DO BRASIL</span>
+            <h2>A história não é feita apenas de datas.<br>É feita de pessoas.</h2>
+            <p>
+                Conhecer essas trajetórias é compreender os conflitos,
+                as conquistas e as transformações que formaram o Brasil.
+            </p>
+            <a href="timeline.html" class="botao botao-claro">Voltar à linha do tempo</a>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <a href="../index.html" class="rodape-logo">ATLAS</a>
+        <p>História do Brasil • Conhecimento, memória e identidade.</p>
+        <span>© 2026 Atlas — Projeto educacional</span>
+    </footer>
+
+    <script>
+        const personalidades = [
+
+            // POVOS ORIGINÁRIOS E BRASIL COLÔNIA
+            {
+                periodo: "origens",
+                nome: "Sepé Tiaraju",
+                cargo: "Líder indígena guarani",
+                imagem: "sepe-tiaraju.jpg",
+                nascimento: "Data não documentada • região das Missões, atual Rio Grande do Sul",
+                vida: "Líder guarani que participou da resistência dos povos missioneiros às disputas territoriais entre Portugal e Espanha no século XVIII.",
+                feitos: "Liderou a resistência indígena durante a Guerra Guaranítica, enfrentando a transferência forçada das populações das missões.",
+                legado: "Tornou-se símbolo da resistência indígena e da defesa dos territórios e da autonomia dos povos originários.",
+                morte: "1756 • região de São Gabriel, atual Rio Grande do Sul. Morreu durante os conflitos da Guerra Guaranítica."
+            },
+            {
+                periodo: "origens",
+                nome: "Tereza de Benguela",
+                cargo: "Líder quilombola",
+                imagem: "tereza-de-benguela.jpg",
+                nascimento: "Data e local de nascimento não documentados • século XVIII",
+                vida: "Liderou o Quilombo do Quariterê, na região do atual Mato Grosso, após a morte de seu companheiro, José Piolho.",
+                feitos: "Organizou a comunidade quilombola, articulando formas de defesa, produção agrícola e organização política.",
+                legado: "Representa a liderança das mulheres negras e a resistência à escravidão no Brasil colonial.",
+                morte: "1770 • região do Quilombo do Quariterê, atual Mato Grosso. Foi capturada durante uma expedição colonial; os registros sobre sua morte apresentam divergências."
+            },
+            {
+                periodo: "origens",
+                nome: "Zumbi dos Palmares",
+                cargo: "Líder do Quilombo dos Palmares",
+                imagem: "zumbi-dos-palmares.jpg",
+                nascimento: "1655 • região de Palmares, atual Alagoas",
+                vida: "Foi uma das principais lideranças do Quilombo dos Palmares, comunidade formada por pessoas que resistiam à escravidão.",
+                feitos: "Liderou a resistência de Palmares contra expedições coloniais e defendeu a autonomia do quilombo.",
+                legado: "Tornou-se símbolo da luta contra o racismo e a escravidão. O Dia da Consciência Negra é celebrado em 20 de novembro, data associada à sua morte.",
+                morte: "20 de novembro de 1695 • Serra Dois Irmãos, atual Alagoas. Foi capturado e executado pelas forças coloniais."
+            },
+            {
+                periodo: "origens",
+                nome: "Dandara dos Palmares",
+                cargo: "Liderança quilombola",
+                imagem: "dandara-dos-palmares.jpg",
+                nascimento: "Data e local de nascimento não documentados",
+                vida: "Participou da organização e da defesa do Quilombo dos Palmares. Sua trajetória é conhecida por registros históricos limitados e pela memória da resistência negra.",
+                feitos: "É associada à defesa de Palmares e à participação das mulheres na organização da comunidade quilombola.",
+                legado: "Representa a presença e a atuação das mulheres negras na resistência à escravidão.",
+                morte: "1694 • Palmares, atual Alagoas. Relatos tradicionais associam sua morte à captura e à recusa em retornar à condição de escravizada."
+            },
+
+            // INDEPENDÊNCIA E BRASIL IMPÉRIO
+            {
+                periodo: "imperio",
+                nome: "Maria Leopoldina",
+                cargo: "Imperatriz do Brasil",
+                imagem: "maria-leopoldina.jpg",
+                nascimento: "22 de janeiro de 1797 • Viena, Áustria",
+                vida: "Arquiduquesa austríaca, casou-se com Dom Pedro e participou ativamente das articulações políticas que antecederam a Independência.",
+                feitos: "Exerceu influência política durante a crise com Portugal e presidiu uma reunião do Conselho de Estado em setembro de 1822.",
+                legado: "É reconhecida por sua participação no processo de Independência e na formação do Brasil como Estado independente.",
+                morte: "11 de dezembro de 1826 • Rio de Janeiro, Brasil. Morreu após um período de problemas de saúde."
+            },
+            {
+                periodo: "imperio",
+                nome: "Dom Pedro I",
+                cargo: "Primeiro imperador do Brasil",
+                imagem: "dom-pedro-i.jpg",
+                nascimento: "12 de outubro de 1798 • Queluz, Portugal",
+                vida: "Príncipe português que se tornou figura central do processo de separação política entre Brasil e Portugal.",
+                feitos: "Proclamou a Independência em 1822, tornou-se o primeiro imperador e outorgou a Constituição de 1824.",
+                legado: "Sua atuação marcou a fundação do Império do Brasil e os primeiros anos de organização do Estado nacional.",
+                morte: "24 de setembro de 1834 • Queluz, Portugal. Morreu em decorrência de tuberculose."
+            },
+            {
+                periodo: "imperio",
+                nome: "Dom Pedro II",
+                cargo: "Segundo imperador do Brasil",
+                imagem: "dom-pedro-ii.jpg",
+                nascimento: "2 de dezembro de 1825 • Rio de Janeiro, Brasil",
+                vida: "Assumiu o trono ainda criança e governou o Brasil durante quase cinco décadas, em um período de mudanças políticas, econômicas e sociais.",
+                feitos: "Acompanhou a expansão das ferrovias, do telégrafo e de instituições científicas e culturais. Seu reinado também atravessou a abolição da escravidão.",
+                legado: "Sua trajetória está ligada à estabilidade institucional do Segundo Reinado e às contradições de uma monarquia escravista.",
+                morte: "5 de dezembro de 1891 • Paris, França. Morreu após complicações de saúde, incluindo pneumonia."
+            },
+            {
+                periodo: "imperio",
+                nome: "Princesa Isabel",
+                cargo: "Regente do Império",
+                imagem: "princesa-isabel.jpg",
+                nascimento: "29 de julho de 1846 • Rio de Janeiro, Brasil",
+                vida: "Filha de Dom Pedro II, exerceu a regência do Império em diferentes ocasiões durante as viagens do pai.",
+                feitos: "Assinou a Lei do Ventre Livre, em 1871, e a Lei Áurea, em 13 de maio de 1888, que extinguiu legalmente a escravidão no Brasil.",
+                legado: "Sua atuação está ligada ao processo legal de abolição, embora a liberdade não tenha sido acompanhada de políticas de reparação e inclusão.",
+                morte: "14 de novembro de 1921 • Eu, França. Morreu no exílio, após problemas de saúde."
+            },
+            {
+                periodo: "imperio",
+                nome: "José Bonifácio de Andrada e Silva",
+                cargo: "Articulador da Independência",
+                imagem: "jose-bonifacio.jpg",
+                nascimento: "13 de junho de 1763 • Santos, São Paulo",
+                vida: "Intelectual, cientista e político, estudou na Europa e retornou ao Brasil, tornando-se uma figura central na política da Independência.",
+                feitos: "Atuou como ministro de Dom Pedro e defendeu a unidade territorial do Brasil. Também apresentou propostas de reformas sociais.",
+                legado: "É conhecido como Patrono da Independência, embora suas ideias e sua atuação política tenham sido marcadas pelas contradições de seu tempo.",
+                morte: "6 de abril de 1838 • Niterói, Rio de Janeiro. A causa específica não é estabelecida de forma consensual nos registros biográficos."
+            },
+            {
+                periodo: "imperio",
+                nome: "Maria Firmina dos Reis",
+                cargo: "Escritora e educadora",
+                imagem: "maria-firmina.jpg",
+                nascimento: "11 de outubro de 1822 • São Luís, Maranhão",
+                vida: "Escritora maranhense, professora e uma das pioneiras da literatura brasileira produzida por mulheres negras.",
+                feitos: "Publicou Úrsula, em 1859, romance que apresenta personagens escravizados sob uma perspectiva crítica à escravidão. Também fundou uma escola mista.",
+                legado: "Sua obra tornou-se referência para a literatura abolicionista e para a valorização da autoria negra feminina.",
+                morte: "11 de novembro de 1917 • Guimarães, Maranhão. A causa específica não é amplamente documentada."
+            },
+
+            // PRIMEIRA REPÚBLICA E ERA VARGAS
+            {
+                periodo: "primeira",
+                nome: "Deodoro da Fonseca",
+                cargo: "Primeiro presidente do Brasil",
+                imagem: "deodoro-da-fonseca.jpg",
+                nascimento: "5 de agosto de 1827 • Alagoas da Lagoa do Sul, atual Marechal Deodoro, Alagoas",
+                vida: "Militar que ganhou destaque no Exército e liderou o movimento que derrubou a monarquia em novembro de 1889.",
+                feitos: "Proclamou a República e tornou-se o primeiro chefe de governo do novo regime.",
+                legado: "Sua presidência marcou o início da República brasileira e de um período de reorganização política.",
+                morte: "23 de agosto de 1892 • Rio de Janeiro. Morreu após problemas respiratórios."
+            },
+            {
+                periodo: "primeira",
+                nome: "Floriano Peixoto",
+                cargo: "Segundo presidente do Brasil",
+                imagem: "floriano-peixoto.jpg",
+                nascimento: "30 de abril de 1839 • Ipioca, Alagoas",
+                vida: "Militar e político, assumiu a presidência após a renúncia de Deodoro da Fonseca.",
+                feitos: "Enfrentou a Revolta da Armada e a Revolução Federalista, consolidando o governo republicano por meio de forte repressão aos opositores.",
+                legado: "Seu governo ficou conhecido pela centralização do poder e pela consolidação inicial da República.",
+                morte: "29 de junho de 1895 • Barra Mansa, Rio de Janeiro. A causa específica não é estabelecida de forma consensual."
+            },
+            {
+                periodo: "primeira",
+                nome: "João Cândido Felisberto",
+                cargo: "Líder da Revolta da Chibata",
+                imagem: "joao-candido.jpg",
+                nascimento: "24 de junho de 1880 • Encruzilhada do Sul, Rio Grande do Sul",
+                vida: "Marinheiro negro que liderou uma mobilização de trabalhadores da Marinha contra castigos físicos e condições degradantes.",
+                feitos: "Foi uma das principais lideranças da Revolta da Chibata, em 1910, que exigia o fim dos castigos corporais na Marinha.",
+                legado: "Passou a ser lembrado como símbolo da luta contra o racismo e a violência institucional.",
+                morte: "6 de dezembro de 1969 • Rio de Janeiro. Morreu após problemas de saúde; a causa específica não é consensual nas fontes biográficas."
+            },
+            {
+                periodo: "primeira",
+                nome: "Anita Malfatti",
+                cargo: "Pintora modernista",
+                imagem: "anita-malfatti.jpg",
+                nascimento: "2 de dezembro de 1889 • São Paulo, Brasil",
+                vida: "Artista plástica que estudou na Europa e nos Estados Unidos e trouxe novas referências para a arte brasileira.",
+                feitos: "Sua exposição de 1917 provocou debates sobre a arte moderna e influenciou o movimento modernista brasileiro.",
+                legado: "É considerada uma das pioneiras do modernismo no Brasil e teve participação importante na renovação das artes visuais.",
+                morte: "6 de novembro de 1964 • São Paulo, Brasil. A causa específica não é amplamente documentada."
+            },
+            {
+                periodo: "primeira",
+                nome: "Antônio Conselheiro",
+                cargo: "Líder religioso de Canudos",
+                imagem: "antonio-conselheiro.jpg",
+                nascimento: "13 de março de 1830 • Quixeramobim, Ceará",
+                vida: "Pregador popular que percorreu o sertão nordestino e reuniu seguidores em torno de uma comunidade em Canudos, no interior da Bahia.",
+                feitos: "Fundou e liderou o arraial de Belo Monte, conhecido como Canudos, que se tornou alvo de expedições militares da República.",
+                legado: "Sua história revela conflitos sociais, desigualdades e a repressão a comunidades populares no início da República.",
+                morte: "22 de setembro de 1897 • Canudos, Bahia. Morreu durante a Guerra de Canudos, provavelmente em decorrência de doença."
+            },
+            {
+                periodo: "primeira",
+                nome: "Ruy Barbosa",
+                cargo: "Jurista, diplomata e político",
+                imagem: "ruy-barbosa.jpg",
+                nascimento: "5 de novembro de 1849 • Salvador, Bahia",
+                vida: "Advogado, escritor e político que participou dos debates sobre a abolição, a República e a organização constitucional do país.",
+                feitos: "Defendeu o federalismo, participou da elaboração institucional da República e representou o Brasil em conferências internacionais.",
+                legado: "É lembrado por sua atuação jurídica, política e diplomática e pela defesa de princípios constitucionais.",
+                morte: "1º de março de 1923 • Petrópolis, Rio de Janeiro. A causa específica não é estabelecida de forma consensual."
+            },
+            {
+                periodo: "primeira",
+                nome: "Getúlio Vargas",
+                cargo: "Presidente do Brasil",
+                imagem: "getulio-vargas.jpg",
+                nascimento: "19 de abril de 1882 • São Borja, Rio Grande do Sul",
+                vida: "Político que chegou ao poder após a Revolução de 1930. Governou em diferentes períodos, incluindo uma ditadura entre 1937 e 1945 e uma presidência eleita entre 1951 e 1954.",
+                feitos: "Criou instituições trabalhistas, sancionou a CLT em 1943 e participou da criação de empresas estatais, como a Petrobras.",
+                legado: "Sua trajetória marcou profundamente o Estado brasileiro, a legislação trabalhista e a relação entre governo, trabalhadores e sindicatos.",
+                morte: "24 de agosto de 1954 • Palácio do Catete, Rio de Janeiro. Morreu por suicídio, com um disparo de arma de fogo."
+            },
+
+            // REPÚBLICA POPULISTA
+            {
+                periodo: "populista",
+                nome: "Juscelino Kubitschek",
+                cargo: "Presidente do Brasil",
+                imagem: "juscelino-kubitschek.jpg",
+                nascimento: "12 de setembro de 1902 • Diamantina, Minas Gerais",
+                vida: "Médico e político, governou o Brasil entre 1956 e 1961, defendendo um projeto de modernização econômica.",
+                feitos: "Implementou o Plano de Metas e promoveu a construção de Brasília, inaugurada em 1960.",
+                legado: "Seu governo ficou associado ao desenvolvimentismo, à industrialização e à transferência da capital federal.",
+                morte: "22 de agosto de 1976 • região de Resende, Rio de Janeiro. Morreu em um acidente automobilístico."
+            },
+            {
+                periodo: "populista",
+                nome: "Carmen Miranda",
+                cargo: "Cantora e atriz",
+                imagem: "carmen-miranda.jpg",
+                nascimento: "9 de fevereiro de 1909 • Marco de Canaveses, Portugal",
+                vida: "Radicada no Brasil desde a infância, tornou-se uma das artistas brasileiras de maior projeção internacional, atuando no rádio, no cinema e no teatro.",
+                feitos: "Popularizou músicas brasileiras e participou de produções cinematográficas nos Estados Unidos, tornando-se um ícone da cultura popular.",
+                legado: "Sua imagem marcou a representação internacional da cultura brasileira, embora também tenha sido associada a estereótipos sobre a América Latina.",
+                morte: "5 de agosto de 1955 • Beverly Hills, Estados Unidos. Morreu após um colapso cardíaco."
+            },
+            {
+                periodo: "populista",
+                nome: "Jânio Quadros",
+                cargo: "Presidente do Brasil",
+                imagem: "janio-quadros.jpg",
+                nascimento: "25 de janeiro de 1917 • Campo Grande, Mato Grosso do Sul",
+                vida: "Professor e político, construiu uma carreira marcada por campanhas de forte apelo popular e chegou à presidência em 1961.",
+                feitos: "Adotou medidas de política interna e externa controversas e renunciou à presidência em agosto de 1961, após poucos meses de governo.",
+                legado: "Sua renúncia provocou uma grave crise política e abriu caminho para a disputa em torno da posse de João Goulart.",
+                morte: "16 de fevereiro de 1992 • São Paulo, Brasil. Morreu após problemas de saúde."
+            },
+            {
+                periodo: "populista",
+                nome: "Carlos Lacerda",
+                cargo: "Jornalista e político",
+                imagem: "carlos-lacerda.jpg",
+                nascimento: "30 de abril de 1914 • Rio de Janeiro, Brasil",
+                vida: "Jornalista e político de oposição a Getúlio Vargas, tornou-se uma das figuras mais influentes e controversas da política brasileira.",
+                feitos: "Fundou o jornal Tribuna da Imprensa, foi governador da Guanabara e participou de disputas políticas que antecederam o golpe de 1964.",
+                legado: "Sua atuação representa a força da imprensa e das disputas ideológicas na política brasileira do século XX.",
+                morte: "21 de maio de 1977 • Rio de Janeiro. Morreu após complicações de saúde."
+            },
+            {
+                periodo: "populista",
+                nome: "Luís Carlos Prestes",
+                cargo: "Militar e dirigente comunista",
+                imagem: "luis-carlos-prestes.jpg",
+                nascimento: "3 de janeiro de 1898 • Porto Alegre, Rio Grande do Sul",
+                vida: "Militar que ganhou notoriedade com a Coluna Prestes e, posteriormente, tornou-se uma das principais lideranças comunistas do país.",
+                feitos: "Liderou a Coluna Prestes e atuou na organização do Partido Comunista do Brasil, além de participar de movimentos políticos nacionais.",
+                legado: "Sua trajetória está ligada à história dos movimentos de esquerda, às lutas políticas e à repressão durante o século XX.",
+                morte: "7 de março de 1990 • Rio de Janeiro, Brasil. Morreu por causas naturais."
+            },
+
+            // REGIME MILITAR E REDEMOCRATIZAÇÃO
+            {
+                periodo: "militar",
+                nome: "Rubens Paiva",
+                cargo: "Engenheiro e deputado federal",
+                imagem: "rubens-paiva.jpg",
+                nascimento: "26 de dezembro de 1929 • Santos, São Paulo",
+                vida: "Engenheiro e político, foi deputado federal e teve seu mandato cassado após o golpe de 1964. Atuou na oposição ao regime militar.",
+                feitos: "Participou da vida política nacional e tornou-se uma das vítimas emblemáticas da repressão estatal durante a ditadura.",
+                legado: "Sua história simboliza a luta por memória, verdade e justiça. Sua trajetória ganhou projeção internacional com o filme Ainda Estou Aqui.",
+                morte: "1971 • Rio de Janeiro. Foi preso, torturado e morto por agentes da ditadura; seu corpo nunca foi localizado."
+            },
+            {
+                periodo: "militar",
+                nome: "Lélia Gonzalez",
+                cargo: "Intelectual e ativista",
+                imagem: "lelia-gonzalez.jpg",
+                nascimento: "1º de fevereiro de 1935 • Belo Horizonte, Minas Gerais",
+                vida: "Professora, filósofa e antropóloga, dedicou sua trajetória ao estudo das relações raciais, do feminismo e da cultura brasileira.",
+                feitos: "Participou da fundação do Movimento Negro Unificado e desenvolveu reflexões fundamentais sobre racismo e sexismo no Brasil.",
+                legado: "É referência do feminismo negro brasileiro e influenciou gerações de pesquisadores e movimentos sociais.",
+                morte: "10 de julho de 1994 • Rio de Janeiro, Brasil. Morreu após um infarto."
+            },
+            {
+                periodo: "militar",
+                nome: "Betinho",
+                cargo: "Sociólogo e ativista social",
+                imagem: "betinho.jpg",
+                nascimento: "3 de novembro de 1935 • Bocaiúva, Minas Gerais",
+                vida: "Sociólogo e ativista, dedicou sua vida à defesa da democracia, dos direitos humanos e ao combate à fome.",
+                feitos: "Criou a Ação da Cidadania contra a Fome, a Miséria e pela Vida, mobilizando a sociedade brasileira em campanhas de solidariedade.",
+                legado: "Tornou-se símbolo da mobilização social e da luta contra a fome e a desigualdade.",
+                morte: "9 de agosto de 1997 • Rio de Janeiro. Morreu em decorrência de complicações relacionadas à AIDS."
+            },
+            {
+                periodo: "militar",
+                nome: "Chico Mendes",
+                cargo: "Seringueiro e ambientalista",
+                imagem: "chico-mendes.jpg",
+                nascimento: "15 de dezembro de 1944 • Xapuri, Acre",
+                vida: "Trabalhador seringueiro que se tornou liderança sindical e defensor da Amazônia e dos direitos das populações tradicionais.",
+                feitos: "Organizou movimentos de seringueiros e promoveu os empates, ações coletivas para impedir o desmatamento e a expulsão de comunidades.",
+                legado: "Sua atuação ganhou reconhecimento internacional e fortaleceu a defesa dos povos da floresta e da preservação ambiental.",
+                morte: "22 de dezembro de 1988 • Xapuri, Acre. Foi assassinado por fazendeiros ligados a conflitos de terra."
+            },
+
+            // BRASIL CONTEMPORÂNEO
+            {
+                periodo: "contemporaneo",
+                nome: "Ailton Krenak",
+                cargo: "Escritor, filósofo e liderança indígena",
+                imagem: "ailton-krenak.jpg",
+                nascimento: "29 de setembro de 1953 • região do vale do rio Doce, Minas Gerais",
+                vida: "Intelectual e liderança do povo Krenak, atua na defesa dos direitos indígenas, da natureza e de outras formas de compreender a relação entre humanidade e território.",
+                feitos: "Teve participação importante na mobilização indígena durante a Constituinte de 1987–1988 e publicou obras de grande repercussão.",
+                legado: "É uma das vozes mais reconhecidas do pensamento indígena contemporâneo e da crítica à exploração ambiental.",
+                morte: "Personalidade viva."
+            },
+            {
+                periodo: "contemporaneo",
+                nome: "Sônia Guajajara",
+                cargo: "Liderança indígena e ministra",
+                imagem: "sonia-guajajara.jpg",
+                nascimento: "6 de março de 1974 • Terra Indígena Arariboia, Maranhão",
+                vida: "Ativista do povo Guajajara, construiu sua trajetória na defesa dos territórios indígenas e dos direitos dos povos originários.",
+                feitos: "Atuou em organizações indígenas nacionais e tornou-se ministra dos Povos Indígenas em 2023.",
+                legado: "Sua presença na política institucional representa a ampliação da participação indígena nos espaços de decisão do país.",
+                morte: "Personalidade viva."
+            },
+            {
+                periodo: "contemporaneo",
+                nome: "Célia Xakriabá",
+                cargo: "Educadora e liderança indígena",
+                imagem: "celia-xakriaba.jpg",
+                nascimento: "1990 • Terra Indígena Xakriabá, Minas Gerais",
+                vida: "Professora e ativista do povo Xakriabá, atua na defesa da educação indígena, dos territórios e da participação política dos povos originários.",
+                feitos: "Participou de mobilizações nacionais indígenas e foi eleita deputada federal por Minas Gerais em 2022.",
+                legado: "Representa a presença de novas lideranças indígenas na política e na defesa dos direitos coletivos.",
+                morte: "Personalidade viva."
+            },
+            {
+                periodo: "contemporaneo",
+                nome: "Paulo Freire",
+                cargo: "Educador e filósofo",
+                imagem: "paulo-freire.jpg",
+                nascimento: "19 de setembro de 1921 • Recife, Pernambuco",
+                vida: "Educador brasileiro que desenvolveu uma proposta pedagógica baseada no diálogo, na consciência crítica e na valorização da experiência dos estudantes.",
+                feitos: "Criou um método de alfabetização de adultos e publicou Pedagogia do Oprimido, obra de grande influência internacional.",
+                legado: "É reconhecido mundialmente por sua contribuição à educação crítica e à defesa de uma aprendizagem emancipadora.",
+                morte: "2 de maio de 1997 • São Paulo, Brasil. Morreu após complicações cardíacas."
+            }
+
+        ];
+
+        const containers = {
+            origens: document.getElementById("cards-origens"),
+            imperio: document.getElementById("cards-imperio"),
+            primeira: document.getElementById("cards-primeira"),
+            populista: document.getElementById("cards-populista"),
+            militar: document.getElementById("cards-militar"),
+            contemporaneo: document.getElementById("cards-contemporaneo")
+        };
+
+      function criarCard(pessoa) {
+    return `
+        <article class="card-personalidade">
+
+            <div class="imagem-personalidade">
+                <img src="../assets/images/${pessoa.imagem}"
+                     alt="Retrato de ${pessoa.nome}"
+                     loading="lazy"
+                     onerror="this.style.display='none'; this.parentElement.classList.add('sem-imagem');">
+
+                <span class="selo-periodo">${pessoa.cargo}</span>
+            </div>
+
+            <div class="conteudo-card">
+
+                <h3>${pessoa.nome}</h3>
+
+                <p class="nascimento">${pessoa.nascimento}</p>
+
+                <div class="linha-card"></div>
+
+                <details class="detalhes-personalidade">
+
+                    <summary>
+                        <span>Conhecer trajetória</span>
+                    </summary>
+
+                    <div class="biografia">
+
+                        <h4>Trajetória</h4>
+                        <p>${pessoa.vida}</p>
+
+                        <h4>Principais realizações</h4>
+                        <p>${pessoa.feitos}</p>
+
+                        <h4>Legado histórico</h4>
+                        <p>${pessoa.legado}</p>
+                        <h4>Falecimento</h4>
+                        <p>${pessoa.morte}</p>
+
+                    </div>
+
+                </details>
+
+            </div>
+        </article>
+
+            `;
+        }
+
+        personalidades.forEach(pessoa => {
+            containers[pessoa.periodo].insertAdjacentHTML("beforeend", criarCard(pessoa));
+        });
+
+        // FILTRO DOS PERÍODOS
+        const botoesFiltro = document.querySelectorAll(".filtro");
+        const periodos = document.querySelectorAll(".periodo");
+
+        botoesFiltro.forEach(botao => {
+            botao.addEventListener("click", () => {
+                botoesFiltro.forEach(item => item.classList.remove("ativo"));
+                botao.classList.add("ativo");
+
+                const filtro = botao.dataset.filtro;
+
+                periodos.forEach(periodo => {
+                    const corresponde =
+                        filtro === "todos" ||
+                        periodo.dataset.periodo === filtro;
+
+                    periodo.classList.toggle("escondido", !corresponde);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

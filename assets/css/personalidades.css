@@ -1,0 +1,590 @@
+
+:root {
+    --creme: #f5f0e5;
+    --creme-escuro: #e9dfcd;
+    --verde: #aab5a0;
+    --verde-escuro: #53634f;
+    --amarelo: #d9bd79;
+    --terracota: #ad674e;
+    --marrom: #49372d;
+    --marrom-claro: #796354;
+    --branco: #fffdf8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--creme);
+    color: var(--marrom);
+    font-family: "DM Sans", sans-serif;
+}
+
+/* MENU */
+
+.topo {
+    width: 100%;
+    min-height: 88px;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255, 253, 248, 0.25);
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--branco);
+    line-height: 1;
+}
+
+.logo span {
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo small {
+    margin-top: 6px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.menu a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--amarelo);
+}
+
+/* CAPA */
+
+.capa {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    padding: 150px 10% 90px;
+    position: relative;
+    background:
+        linear-gradient(90deg,
+            rgba(35, 29, 23, 0.83),
+            rgba(35, 29, 23, 0.48),
+            rgba(35, 29, 23, 0.15)),
+        url("../images/personalidades-capa.jpg") center 35% / cover no-repeat;
+}
+
+.capa-conteudo {
+    max-width: 680px;
+    color: var(--branco);
+}
+
+.sobretitulo,
+.marcador {
+    color: var(--terracota);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.capa .sobretitulo {
+    color: var(--amarelo);
+}
+
+.capa h1 {
+    margin: 22px 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 7vw, 78px);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.capa p {
+    max-width: 520px;
+    color: rgba(255, 253, 248, 0.88);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background: var(--terracota);
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: var(--marrom);
+    transform: translateY(-2px);
+}
+
+/* INTRODUÇÃO */
+
+.introducao {
+    max-width: 850px;
+    margin: auto;
+    padding: 95px 25px 75px;
+    text-align: center;
+}
+
+.introducao h2,
+.navegacao-titulo h2 {
+    margin: 16px 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+}
+
+.introducao p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--marrom-claro);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* NAVEGAÇÃO DOS PERÍODOS */
+
+.navegacao-periodos {
+    padding: 55px 8% 60px;
+    background: var(--creme-escuro);
+    text-align: center;
+}
+
+.navegacao-titulo h2 {
+    margin-bottom: 30px;
+}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.filtro {
+    padding: 12px 17px;
+    border: 1px solid rgba(73, 55, 45, 0.25);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--marrom);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtro:hover {
+    border-color: var(--terracota);
+    color: var(--terracota);
+}
+
+.filtro.ativo {
+    background: var(--verde-escuro);
+    border-color: var(--verde-escuro);
+    color: var(--branco);
+}
+
+/* ACERVO */
+
+.acervo {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 35px 100px;
+}
+
+.periodo {
+    padding-top: 65px;
+    scroll-margin-top: 30px;
+}
+
+.periodo.escondido {
+    display: none;
+}
+
+.periodo-cabecalho {
+    margin-bottom: 32px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(73, 55, 45, 0.2);
+}
+
+.periodo-cabecalho span {
+    color: var(--terracota);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.periodo-cabecalho h2 {
+    margin: 12px 0 8px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 4vw, 38px);
+    font-weight: 500;
+}
+
+.periodo-cabecalho p {
+    color: var(--marrom-claro);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CARDS */
+
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.card-personalidade {
+    align-self: start;
+    height: fit-content;
+    overflow: hidden;
+    background: var(--branco);
+    border: 1px solid rgba(73, 55, 45, 0.1);
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(73, 55, 45, 0.06);
+    transition: box-shadow 0.3s;
+}
+
+.card-personalidade:hover {
+    box-shadow: 0 13px 30px rgba(73, 55, 45, 0.12);
+}
+
+.imagem-personalidade {
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--verde), var(--creme-escuro));
+}
+
+.imagem-personalidade img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.card-personalidade:hover .imagem-personalidade img {
+    transform: scale(1.04);
+}
+
+.imagem-personalidade.sem-imagem::after {
+    content: "Retrato histórico";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--marrom);
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+}
+
+.selo-periodo {
+    position: absolute;
+    bottom: 13px;
+    left: 13px;
+    max-width: calc(100% - 26px);
+    padding: 8px 11px;
+    background: rgba(73, 55, 45, 0.88);
+    color: var(--branco);
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    border-radius: 2px;
+}
+
+.conteudo-card {
+    padding: 22px;
+    height: auto;
+}
+
+.conteudo-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.nascimento {
+    margin-top: 10px;
+    color: var(--marrom-claro);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.linha-card {
+    width: 40px;
+    height: 2px;
+    margin: 18px 0;
+    background: var(--terracota);
+}
+
+/* EXPANSÃO INDIVIDUAL */
+
+.detalhes-personalidade {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.detalhes-personalidade summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.detalhes-personalidade summary::-webkit-details-marker {
+    display: none;
+}
+
+.detalhes-personalidade summary::after {
+    content: "+";
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--terracota);
+}
+
+.detalhes-personalidade[open] summary::after {
+    content: "−";
+}
+
+.detalhes-personalidade .biografia {
+    display: block;
+    padding-top: 18px;
+    height: auto;
+}
+
+.biografia h4 {
+    margin: 17px 0 6px;
+    color: var(--terracota);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.biografia p {
+    color: var(--marrom-claro);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.biografia h4 {
+    margin: 17px 0 6px;
+    color: var(--terracota);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.biografia p {
+    color: var(--marrom-claro);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* MENSAGEM FINAL */
+
+.mensagem-final {
+    padding: 90px 25px;
+    background: var(--verde-escuro);
+    color: var(--branco);
+    text-align: center;
+}
+
+.mensagem-final .marcador {
+    color: var(--amarelo);
+}
+
+.mensagem-final h2 {
+    margin: 20px 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.mensagem-final p {
+    max-width: 620px;
+    margin: auto;
+    color: rgba(255, 253, 248, 0.8);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.botao-claro {
+    background: var(--amarelo);
+    color: var(--marrom);
+}
+
+.botao-claro:hover {
+    background: var(--branco);
+    color: var(--marrom);
+}
+
+/* RODAPÉ */
+
+.rodape {
+    padding: 35px 20px;
+    background: var(--creme);
+    border-top: 1px solid rgba(73, 55, 45, 0.2);
+    text-align: center;
+}
+
+.rodape-logo {
+    color: var(--marrom);
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.rodape p {
+    margin: 9px 0;
+    color: var(--marrom-claro);
+    font-size: 12px;
+}
+
+.rodape span {
+    color: var(--marrom-claro);
+    font-size: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 950px) {
+    .grade-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .topo {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 620px) {
+    .topo {
+        min-height: 75px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+        padding: 15px 6%;
+        background: rgba(73, 55, 45, 0.35);
+    }
+
+    .logo span {
+        font-size: 23px;
+    }
+
+    .menu {
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .menu a {
+        flex-shrink: 0;
+        font-size: 11px;
+    }
+
+    .capa {
+        min-height: 570px;
+        padding: 175px 7% 70px;
+        background-position: center;
+    }
+
+    .capa h1 {
+        font-size: 49px;
+    }
+
+    .capa p {
+        font-size: 14px;
+    }
+
+    .introducao {
+        padding: 70px 22px;
+    }
+
+    .navegacao-periodos {
+        padding: 45px 6%;
+    }
+
+    .filtros {
+        gap: 8px;
+    }
+
+    .filtro {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .acervo {
+        padding: 15px 18px 70px;
+    }
+
+    .periodo {
+        padding-top: 50px;
+    }
+
+    .grade-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .imagem-personalidade {
+        height: 300px;
+    }
+
+    .mensagem-final {
+        padding: 70px 22px;
+    }
+}

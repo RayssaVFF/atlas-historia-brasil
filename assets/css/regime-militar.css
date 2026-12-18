@@ -1,0 +1,1000 @@
+
+/* =========================================
+   ATLAS — REGIME MILITAR
+   Identidade editorial histórica
+========================================= */
+
+:root {
+    --creme: #f5f0e5;
+    --creme-escuro: #e9dfcd;
+    --verde: #aab5a0;
+    --verde-escuro: #53634f;
+    --amarelo: #d9bd79;
+    --terracota: #ad674e;
+    --marrom: #49372d;
+    --marrom-claro: #796354;
+    --branco: #fffdf8;
+    --sombra: 0 12px 35px rgba(73, 55, 45, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--marrom);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+main {
+    overflow: hidden;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.cabecalho {
+    width: 100%;
+    min-height: 88px;
+    padding: 15px 8%;
+    background-color: var(--creme);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+    border-bottom: 1px solid rgba(73, 55, 45, 0.12);
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    color: var(--marrom);
+}
+
+.logo span {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.logo small {
+    margin-top: 6px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: var(--terracota);
+}
+
+
+/* =========================================
+   CAPA PRINCIPAL
+========================================= */
+
+.hero-militar {
+    min-height: 610px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(31, 29, 25, 0.83),
+            rgba(31, 29, 25, 0.43),
+            rgba(31, 29, 25, 0.12)
+        ),
+        url("../images/militar-capa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+}
+
+.hero-conteudo {
+    max-width: 690px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-etiqueta,
+.etiqueta-editorial {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero-etiqueta {
+    color: var(--amarelo);
+    margin-bottom: 20px;
+}
+
+.hero-conteudo h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 7vw, 86px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+.hero-conteudo p {
+    max-width: 580px;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    color: #f4eee4;
+}
+
+.botao-principal {
+    display: inline-block;
+    padding: 15px 28px;
+    background-color: var(--amarelo);
+    color: var(--marrom);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+}
+
+.botao-principal:hover {
+    background-color: var(--branco);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.introducao-militar {
+    max-width: 1250px;
+    margin: 100px auto;
+    padding: 0 35px;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.etiqueta-editorial {
+    color: var(--terracota);
+    margin-bottom: 17px;
+}
+
+.introducao-texto h2,
+.titulo-secao h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 47px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.introducao-texto p {
+    font-size: 19px;
+    margin-bottom: 18px;
+    color: var(--marrom-claro);
+}
+
+.introducao-imagem {
+    height: 410px;
+    overflow: hidden;
+}
+
+.introducao-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   TÓPICOS HISTÓRICOS
+========================================= */
+
+.topico-militar {
+    max-width: 1250px;
+    margin: 120px auto;
+    padding: 0 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.topico-imagem {
+    height: 430px;
+    overflow: hidden;
+    background-color: var(--creme-escuro);
+}
+
+.topico-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.topico-imagem:hover img {
+    transform: scale(1.035);
+}
+
+.topico-texto {
+    padding: 20px 0;
+}
+
+.numero-topico {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: var(--terracota);
+    line-height: 1;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+.topico-texto h2,
+.topico-destaque-conteudo h2,
+.economia-conteudo h2,
+.diretas-conteudo h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.topico-texto p,
+.topico-destaque-conteudo p,
+.economia-conteudo p,
+.diretas-conteudo p {
+    font-size: 18px;
+    color: var(--marrom-claro);
+    margin-bottom: 17px;
+}
+
+.topico-imagem-direita .topico-texto {
+    order: 1;
+}
+
+.topico-imagem-direita .topico-imagem {
+    order: 2;
+}
+
+
+/* =========================================
+   AI-5 — BLOCO DE DESTAQUE
+========================================= */
+
+.topico-destaque {
+    max-width: 100%;
+    margin: 130px 0;
+    padding: 80px max(8%, calc((100% - 1120px) / 2));
+    background-color: var(--marrom);
+    color: var(--branco);
+    grid-template-columns: 0.95fr 1fr;
+    gap: 65px;
+}
+
+.topico-destaque .numero-topico {
+    color: var(--amarelo);
+}
+
+.topico-destaque .etiqueta-editorial {
+    color: var(--amarelo);
+}
+
+.topico-destaque-conteudo h2 {
+    color: var(--branco);
+}
+
+.topico-destaque-conteudo p {
+    color: #e2d8ca;
+}
+
+.topico-destaque-imagem {
+    height: 470px;
+    overflow: hidden;
+}
+
+.topico-destaque-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   ECONOMIA — COMPOSIÇÃO PANORÂMICA
+========================================= */
+
+.economia-militar {
+    margin: 130px 0;
+    padding: 100px 9%;
+    background-color: var(--creme-escuro);
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.economia-conteudo {
+    max-width: 550px;
+    margin-left: auto;
+}
+
+.economia-imagem {
+    height: 500px;
+    overflow: hidden;
+}
+
+.economia-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   DIRETAS JÁ — ENCERRAMENTO HISTÓRICO
+========================================= */
+
+.diretas-militar {
+    max-width: 1250px;
+    margin: 130px auto;
+    padding: 0 35px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.diretas-imagem {
+    height: 470px;
+    overflow: hidden;
+}
+
+.diretas-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.diretas-conteudo {
+    padding: 20px 0;
+}
+
+
+/* =========================================
+   AINDA ESTOU AQUI — SEÇÃO ESPECIAL
+========================================= */
+
+.filme-especial {
+    margin: 140px 0 120px;
+    padding: 100px 9%;
+    background-color: #e6ddce;
+    border-top: 1px solid rgba(73, 55, 45, 0.12);
+    border-bottom: 1px solid rgba(73, 55, 45, 0.12);
+}
+
+.filme-introducao {
+    max-width: 800px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.filme-introducao h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.filme-introducao p {
+    font-size: 19px;
+    color: var(--marrom-claro);
+}
+
+.filme-conteudo {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 75px;
+    align-items: start;
+}
+
+.filme-poster {
+    background-color: var(--marrom);
+    padding: 12px;
+    box-shadow: var(--sombra);
+}
+
+.filme-poster img {
+    width: 100%;
+    max-height: 590px;
+    object-fit: contain;
+    background-color: var(--marrom);
+}
+
+.filme-texto {
+    padding: 10px 0;
+}
+
+.filme-ano {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: var(--terracota);
+}
+
+.filme-texto h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 15px 0 25px;
+}
+
+.filme-texto > p {
+    font-size: 18px;
+    color: var(--marrom-claro);
+    margin-bottom: 20px;
+}
+
+.filme-destaque {
+    margin: 30px 0;
+    padding: 25px;
+    border-left: 4px solid var(--terracota);
+    background-color: rgba(255, 253, 248, 0.65);
+}
+
+.filme-destaque strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.filme-destaque p {
+    font-size: 16px;
+    color: var(--marrom-claro);
+}
+
+.filme-premiacao {
+    margin-top: 35px;
+    padding: 30px;
+    background-color: var(--marrom);
+    color: var(--branco);
+}
+
+.filme-premiacao > span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--amarelo);
+}
+
+.filme-premiacao h4 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+.filme-premiacao p {
+    color: #e9dfcd;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.filme-premiacao ul {
+    margin: 15px 0 20px 20px;
+    color: #e9dfcd;
+    font-size: 16px;
+}
+
+.filme-premiacao li {
+    padding: 4px 0;
+}
+
+.filme-premiacao .filme-vitoria {
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 253, 248, 0.25);
+    color: var(--amarelo);
+    margin-bottom: 0;
+}
+
+.filme-imagem-final {
+    max-width: 1150px;
+    margin: 80px auto 0;
+}
+
+.filme-imagem-final img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.filme-imagem-final p {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 15px;
+    color: var(--marrom-claro);
+    font-style: italic;
+}
+
+
+/* =========================================
+   PERSONAGENS HISTÓRICOS
+========================================= */
+
+.personagens-militar {
+    max-width: 1250px;
+    margin: 130px auto;
+    padding: 0 35px;
+}
+
+.titulo-secao {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.titulo-secao p {
+    font-size: 18px;
+    color: var(--marrom-claro);
+}
+
+.personagens-grade {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.personagem-card {
+    background-color: var(--branco);
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(73, 55, 45, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.personagem-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra);
+}
+
+.personagem-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    object-position: center center;
+    display: block;
+    background-color: var(--creme-escuro);
+}
+
+.personagem-card div {
+    padding: 22px;
+}
+
+.personagem-card span {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    color: var(--terracota);
+}
+
+.personagem-card h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin: 8px 0;
+    line-height: 1.2;
+}
+
+.personagem-card p {
+    font-size: 15px;
+    color: var(--marrom-claro);
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   LINHA DO TEMPO
+========================================= */
+
+.linha-tempo-militar {
+    padding: 100px 9%;
+    background-color: var(--verde);
+}
+
+.linha-tempo-militar .titulo-secao h2 {
+    color: var(--marrom);
+}
+
+.linha-tempo-itens {
+    max-width: 1200px;
+    margin: 65px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.evento-tempo {
+    padding: 30px;
+    background-color: rgba(255, 253, 248, 0.75);
+    border-top: 3px solid var(--terracota);
+    min-height: 175px;
+}
+
+.evento-tempo span {
+    font-family: Georgia, serif;
+    font-size: 31px;
+    color: var(--terracota);
+}
+
+.evento-tempo h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: normal;
+    margin: 7px 0;
+}
+
+.evento-tempo p {
+    font-size: 15px;
+    color: var(--marrom-claro);
+}
+
+
+/* =========================================
+   REFERÊNCIAS
+========================================= */
+
+.referencias-militar {
+    max-width: 1000px;
+    margin: 110px auto;
+    padding: 0 35px;
+}
+
+.referencias-militar h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin: 10px 0 20px;
+}
+
+.referencias-militar p {
+    font-size: 17px;
+    color: var(--marrom-claro);
+    margin-bottom: 25px;
+}
+
+.referencias-militar ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.referencias-militar li a {
+    display: block;
+    padding: 15px 18px;
+    background-color: var(--creme-escuro);
+    border-left: 3px solid var(--verde-escuro);
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.referencias-militar li a:hover {
+    background-color: var(--verde);
+    padding-left: 23px;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: var(--marrom);
+    color: var(--creme);
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.logo-rodape {
+    display: inline-flex;
+    flex-direction: column;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    line-height: 1;
+}
+
+.logo-rodape small {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: normal;
+    margin-top: 8px;
+}
+
+.rodape p {
+    margin: 25px 0;
+    color: #e2d8ca;
+    font-size: 17px;
+}
+
+.rodape > span {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #c9bbaa;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .introducao-militar,
+    .topico-militar,
+    .diretas-militar {
+        gap: 40px;
+    }
+
+    .personagens-grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filme-conteudo {
+        gap: 40px;
+    }
+
+    .economia-militar {
+        gap: 40px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — CELULARES
+========================================= */
+
+@media (max-width: 700px) {
+
+    .cabecalho {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    .hero-militar {
+        min-height: 540px;
+        padding: 80px 7%;
+        background-position: center;
+    }
+
+    .hero-conteudo h1 {
+        font-size: 48px;
+    }
+
+    .hero-conteudo p {
+        font-size: 17px;
+    }
+
+    .introducao-militar,
+    .topico-militar,
+    .diretas-militar,
+    .economia-militar,
+    .filme-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .introducao-militar,
+    .topico-militar,
+    .diretas-militar {
+        margin: 75px auto;
+        padding: 0 22px;
+    }
+
+    .introducao-imagem,
+    .topico-imagem,
+    .diretas-imagem {
+        height: 300px;
+    }
+
+    .topico-imagem-direita .topico-texto,
+    .topico-imagem-direita .topico-imagem {
+        order: initial;
+    }
+
+    .topico-destaque {
+        margin: 80px 0;
+        padding: 65px 22px;
+        grid-template-columns: 1fr;
+    }
+
+    .topico-destaque-imagem {
+        height: 300px;
+    }
+
+    .economia-militar {
+        margin: 80px 0;
+        padding: 65px 22px;
+    }
+
+    .economia-conteudo {
+        margin: 0;
+    }
+
+    .economia-imagem {
+        height: 300px;
+    }
+
+    .filme-especial {
+        margin: 80px 0;
+        padding: 70px 22px;
+    }
+
+    .filme-introducao {
+        margin-bottom: 40px;
+    }
+
+    .filme-poster {
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .filme-poster img {
+        max-height: 480px;
+    }
+
+    .filme-imagem-final {
+        margin-top: 50px;
+    }
+
+    .filme-imagem-final img {
+        height: 260px;
+    }
+
+    .personagens-militar {
+        margin: 80px auto;
+        padding: 0 20px;
+    }
+
+    .personagens-grade {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .personagem-card img {
+        height: 190px;
+    }
+
+    .personagem-card div {
+        padding: 14px;
+    }
+
+    .personagem-card h3 {
+        font-size: 19px;
+    }
+
+    .personagem-card p {
+        font-size: 13px;
+    }
+
+    .personagem-card span {
+        font-size: 8px;
+    }
+
+    .linha-tempo-militar {
+        padding: 70px 22px;
+    }
+
+    .linha-tempo-itens {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .referencias-militar {
+        margin: 75px auto;
+        padding: 0 22px;
+    }
+
+    .referencias-militar ul {
+        grid-template-columns: 1fr;
+    }
+
+    .rodape {
+        padding: 45px 20px;
+    }
+
+}
+
+
+/* =========================================
+   TELAS MUITO PEQUENAS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .personagens-grade {
+        grid-template-columns: 1fr;
+    }
+
+    .personagem-card img {
+        height: 260px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+}

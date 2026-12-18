@@ -1,0 +1,120 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F5EBDD;
+    color: #392519;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+.cabecalho {
+    width: 100%;
+    padding: 25px 8%;
+    background-color: #392519;
+    color: #F5EBDD;
+}
+
+.logo h2 {
+    font-size: 22px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+.rodape {
+    padding: 25px;
+    background-color: #392519;
+    color: #F5EBDD;
+    text-align: center;
+    font-size: 14px;
+}
+/* =================================
+   CABEÇALHO E MENU DE NAVEGAÇÃO
+================================= */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background-color: #523b2d;
+}
+
+.logo a {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a3e99a;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: #F5EBDD;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #E8B84D;
+}
+
+/* MENU EM TELAS MENORES */
+
+@media (max-width: 700px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+}

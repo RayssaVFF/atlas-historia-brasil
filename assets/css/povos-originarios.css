@@ -1,0 +1,479 @@
+
+/* =========================================
+   ATLAS — POVOS ORIGINÁRIOS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F5EBDD;
+    color: #392519;
+    font-family: 'Outfit', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho-povos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #392519;
+    border-bottom: 1px solid #8A6850;
+}
+
+.logo-povos {
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+}
+
+.logo-povos strong {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.logo-povos span {
+    margin-top: 4px;
+    color: #F5EBDD;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.menu-povos {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-povos a {
+    color: #F5EBDD;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.menu-povos a:hover {
+    color: #E8B84D;
+}
+
+
+/* CAPA */
+
+.capa-povos {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 570px;
+    overflow: hidden;
+    background: #392519;
+}
+
+.imagem-capa-povos {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.72;
+}
+
+.capa-povos::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(35, 23, 16, 0.88),
+        rgba(35, 23, 16, 0.25)
+    );
+}
+
+.conteudo-capa-povos {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    padding: 90px 10%;
+    color: #FFFFFF;
+}
+
+.conteudo-capa-povos > span {
+    color: #E8B84D;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.conteudo-capa-povos h1 {
+    margin: 25px 0 15px;
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 7vw, 82px);
+    font-weight: normal;
+}
+
+.conteudo-capa-povos p {
+    max-width: 550px;
+    font-family: Georgia, serif;
+    font-size: clamp(20px, 3vw, 29px);
+    line-height: 1.5;
+}
+
+.botao-explorar {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 23px;
+    border: 1px solid #E8B84D;
+    color: #FFFFFF;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.botao-explorar:hover {
+    background: #E8B84D;
+    color: #392519;
+}
+
+.data-capa {
+    position: absolute;
+    z-index: 2;
+    right: 8%;
+    bottom: 35px;
+    color: #FFFFFF;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* INTRODUÇÃO E DADOS */
+
+.resumo-inicial {
+    padding: 95px 10%;
+    text-align: center;
+}
+
+.etiqueta-secao {
+    color: #A16D4A;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.resumo-inicial h2,
+.titulo-presente h2,
+.fontes-povos h2 {
+    margin: 18px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: normal;
+}
+
+.resumo-inicial > p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #756253;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.dados-povos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 55px auto 0;
+}
+
+.dados-povos div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 25px 15px;
+    border-top: 1px solid #B69A7E;
+    border-bottom: 1px solid #B69A7E;
+}
+
+.dados-povos strong {
+    color: #A16D4A;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.dados-povos span {
+    color: #756253;
+    font-size: 12px;
+}
+
+
+/* TÓPICOS HISTÓRICOS */
+
+.topico-povos {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+    padding: 85px 10%;
+}
+
+.topico-invertido {
+    background: #F0E6D7;
+}
+
+.topico-invertido .texto-topico {
+    order: 2;
+}
+
+.topico-invertido .imagem-topico {
+    order: 1;
+}
+
+.numero-topico {
+    color: #A16D4A;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.texto-topico h2 {
+    margin: 18px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: normal;
+}
+
+.texto-topico p {
+    color: #756253;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.texto-topico ul,
+.bloco-presente ul {
+    padding-left: 20px;
+    color: #654A36;
+    font-size: 13px;
+    line-height: 2.1;
+}
+
+.texto-topico li::marker,
+.bloco-presente li::marker {
+    color: #B87542;
+}
+
+.imagem-topico {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.nota-topico {
+    display: block;
+    margin-top: 20px;
+    color: #8A6850;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+
+/* POVOS INDÍGENAS HOJE */
+
+.secao-presente {
+    padding: 100px 10%;
+    background: #E9DDCC;
+}
+
+.titulo-presente {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.titulo-presente p {
+    color: #756253;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.bloco-presente {
+    display: grid;
+    grid-template-columns: 0.85fr 1fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1100px;
+    margin: 0 auto 75px;
+}
+
+.bloco-presente:last-child {
+    margin-bottom: 0;
+}
+
+.bloco-presente img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.bloco-presente h3 {
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+}
+
+.bloco-presente p {
+    color: #756253;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.bloco-presente ul {
+    line-height: 1.9;
+}
+
+.bloco-invertido img {
+    order: 2;
+}
+
+.bloco-invertido div {
+    order: 1;
+}
+
+
+/* FRASE FINAL */
+
+.frase-final-povos {
+    padding: 100px 10%;
+    background: #392519;
+    color: #F5EBDD;
+    text-align: center;
+}
+
+.frase-final-povos p {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 42px);
+    line-height: 1.5;
+}
+
+.frase-final-povos span {
+    color: #E8B84D;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+
+/* FONTES */
+
+.fontes-povos {
+    padding: 75px 10%;
+}
+
+.fontes-povos h2 {
+    font-size: 32px;
+}
+
+.fontes-povos ul {
+    padding-left: 20px;
+    line-height: 2.4;
+}
+
+.fontes-povos a {
+    color: #526747;
+    font-size: 13px;
+}
+
+.fontes-povos a:hover {
+    text-decoration: underline;
+}
+
+
+/* RODAPÉ */
+
+.rodape-povos {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 8%;
+    background: #392519;
+    color: #F5EBDD;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.rodape-povos a {
+    color: #E8B84D;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .cabecalho-povos {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-povos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .topico-povos,
+    .bloco-presente {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 60px 7%;
+    }
+
+    .topico-invertido .texto-topico,
+    .topico-invertido .imagem-topico,
+    .bloco-invertido img,
+    .bloco-invertido div {
+        order: initial;
+    }
+
+    .imagem-topico,
+    .bloco-presente img {
+        height: 300px;
+    }
+
+    .dados-povos {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-presente,
+    .resumo-inicial,
+    .fontes-povos {
+        padding: 65px 7%;
+    }
+
+    .rodape-povos {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

@@ -1,0 +1,681 @@
+
+/* =====================================
+   ATLAS — BRASIL COLÔNIA
+   Identidade visual do projeto
+===================================== */
+
+:root {
+    --marrom-escuro: #38251d;
+    --marrom: #684532;
+    --terracota: #a85f3d;
+    --laranja: #c77b43;
+    --amarelo: #e4bd79;
+    --creme: #f7f1e7;
+    --creme-escuro: #eee3d2;
+    --verde-pastel: #a6aa87;
+    --texto: #46372d;
+    --branco: #fffdf9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    width: 100%;
+    min-height: 82px;
+    padding: 15px 7%;
+    background-color: var(--marrom-escuro);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--creme);
+    line-height: 1.2;
+}
+
+.logo span {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.logo small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--amarelo);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #f7eee2;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--amarelo);
+}
+
+
+/* =====================================
+   CAPA
+===================================== */
+
+.capa-colonia {
+    min-height: 590px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--marrom-escuro);
+    padding: 80px 9%;
+}
+
+.imagem-capa-colonia {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.75;
+}
+
+.capa-colonia::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(38, 25, 18, 0.94) 0%,
+        rgba(38, 25, 18, 0.73) 48%,
+        rgba(38, 25, 18, 0.15) 100%
+    );
+    z-index: 1;
+}
+
+.conteudo-capa-colonia {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    color: var(--branco);
+}
+
+.etiqueta,
+.subtitulo {
+    display: block;
+    color: var(--terracota);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.etiqueta {
+    color: var(--amarelo);
+}
+
+.conteudo-capa-colonia h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin-bottom: 24px;
+}
+
+.conteudo-capa-colonia p {
+    max-width: 550px;
+    color: #f3e9dc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.botao-explorar {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 23px;
+    background-color: var(--amarelo);
+    color: var(--marrom-escuro);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.botao-explorar:hover {
+    background-color: var(--creme);
+    transform: translateY(-3px);
+}
+
+.botao-explorar span {
+    font-size: 18px;
+}
+
+.indicador-capa {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    right: 8%;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    color: var(--creme);
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.indicador-capa span:first-child {
+    color: var(--amarelo);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   ESTRUTURA GERAL
+===================================== */
+
+.secao-container {
+    width: min(1120px, 86%);
+    margin: 0 auto;
+}
+
+main {
+    padding-bottom: 50px;
+}
+
+
+/* =====================================
+   INTRODUÇÃO
+===================================== */
+
+.introducao {
+    display: grid;
+    grid-template-columns: 1.6fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+    padding-top: 100px;
+    padding-bottom: 90px;
+}
+
+.texto-introducao h2,
+.fontes h2,
+.personagens h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--marrom-escuro);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.texto-introducao p {
+    color: #66564a;
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.destaque-introducao {
+    padding: 35px;
+    background-color: var(--creme-escuro);
+    border-left: 4px solid var(--terracota);
+}
+
+.numero-destaque {
+    display: block;
+    color: var(--terracota);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 64px;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.destaque-introducao p {
+    color: var(--marrom-escuro);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.destaque-introducao small {
+    display: block;
+    margin-top: 12px;
+    color: #77675b;
+    font-size: 11px;
+}
+
+
+/* =====================================
+   ATALHOS
+===================================== */
+
+.atalhos-topicos {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    background-color: #e9ddca;
+    border-top: 1px solid #dfcfb9;
+    border-bottom: 1px solid #dfcfb9;
+}
+
+.atalhos-topicos span {
+    color: var(--terracota);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.atalhos-topicos a {
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.atalhos-topicos a:hover {
+    color: var(--terracota);
+}
+
+
+/* =====================================
+   TÓPICOS HISTÓRICOS
+===================================== */
+
+.topico {
+    display: grid;
+    grid-template-columns: 55px 1fr 0.9fr;
+    align-items: center;
+    gap: 35px;
+    padding-top: 95px;
+    padding-bottom: 95px;
+    border-bottom: 1px solid #e4d7c5;
+}
+
+.topico-invertido {
+    grid-template-columns: 55px 0.9fr 1fr;
+}
+
+.topico-invertido .conteudo-topico {
+    order: 2;
+}
+
+.topico-invertido .imagem-topico {
+    order: 3;
+}
+
+.numero-topico {
+    align-self: start;
+    color: var(--terracota);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: bold;
+    border-top: 2px solid var(--terracota);
+    padding-top: 10px;
+}
+
+.conteudo-topico h2 {
+    color: var(--marrom-escuro);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.resumo-topico {
+    color: #695648;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.conteudo-topico ul {
+    padding-left: 19px;
+    margin-bottom: 25px;
+}
+
+.conteudo-topico li {
+    color: #65564a;
+    font-size: 14px;
+    padding-left: 5px;
+    margin-bottom: 10px;
+}
+
+.conteudo-topico li::marker {
+    color: var(--terracota);
+}
+
+.curiosidade {
+    padding: 17px 20px;
+    background-color: #eee4d5;
+    border-left: 3px solid var(--laranja);
+    color: #655044;
+    font-size: 13px;
+}
+
+.curiosidade strong {
+    display: block;
+    color: var(--terracota);
+    margin-bottom: 5px;
+}
+
+.imagem-topico {
+    width: 100%;
+    margin: 0;
+}
+
+.imagem-topico img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 12px 30px rgba(65, 43, 27, 0.12);
+}
+
+.imagem-topico figcaption {
+    color: #88786a;
+    font-size: 11px;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   PERSONAGENS HISTÓRICOS
+===================================== */
+
+.personagens {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.personagens h2 {
+    margin-bottom: 12px;
+}
+
+.descricao-personagens {
+    color: #716052;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.grade-personagens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card-personagem {
+    min-height: 180px;
+    padding: 25px;
+    background-color: #eee4d5;
+    border-bottom: 3px solid var(--terracota);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-personagem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(65, 43, 27, 0.09);
+}
+
+.card-personagem span {
+    color: var(--terracota);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.card-personagem h3 {
+    color: var(--marrom-escuro);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 13px 0 8px;
+}
+
+.card-personagem p {
+    color: #6f5e50;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   FONTES
+===================================== */
+
+.fontes {
+    padding: 65px;
+    margin-bottom: 60px;
+    background-color: #e9ddca;
+}
+
+.fontes h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.fontes p {
+    color: #6b5a4b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.fontes ul {
+    padding-left: 20px;
+}
+
+.fontes li {
+    margin-bottom: 10px;
+    color: var(--marrom);
+}
+
+.fontes a {
+    color: var(--terracota);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.fontes a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    padding: 50px 20px;
+    background-color: var(--marrom-escuro);
+    color: var(--creme);
+    text-align: center;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-bottom: 35px;
+    color: var(--marrom-escuro);
+    background-color: var(--amarelo);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.botao-voltar:hover {
+    background-color: var(--creme);
+    transform: translateY(-3px);
+}
+
+.rodape p {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.rodape small {
+    display: block;
+    color: #d8c4a7;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .introducao {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .topico,
+    .topico-invertido {
+        grid-template-columns: 45px 1fr;
+        gap: 20px;
+    }
+
+    .topico-invertido .conteudo-topico,
+    .topico-invertido .imagem-topico {
+        order: initial;
+    }
+
+    .imagem-topico {
+        grid-column: 2;
+    }
+
+    .grade-personagens {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .capa-colonia {
+        min-height: 520px;
+        padding: 60px 7%;
+    }
+
+    .conteudo-capa-colonia h1 {
+        font-size: 48px;
+    }
+
+    .conteudo-capa-colonia p {
+        font-size: 14px;
+    }
+
+    .indicador-capa {
+        right: 7%;
+        bottom: 20px;
+    }
+
+    .secao-container {
+        width: 88%;
+    }
+
+    .introducao {
+        padding-top: 65px;
+        padding-bottom: 60px;
+    }
+
+    .atalhos-topicos {
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 20px 6%;
+    }
+
+    .topico,
+    .topico-invertido {
+        grid-template-columns: 1fr;
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .numero-topico {
+        width: 45px;
+        font-size: 25px;
+    }
+
+    .imagem-topico {
+        grid-column: 1;
+    }
+
+    .imagem-topico img {
+        height: 250px;
+    }
+
+    .grade-personagens {
+        grid-template-columns: 1fr;
+    }
+
+    .personagens {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .fontes {
+        padding: 30px 23px;
+    }
+
+}

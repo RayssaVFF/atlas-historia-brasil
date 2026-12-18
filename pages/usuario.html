@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Progresso | Atlas — História do Brasil</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/usuario.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="../index.html" class="logo">
+            <span>ATLAS</span>
+            <small>História do Brasil</small>
+        </a>
+
+        <nav class="menu">
+            <a href="../index.html">Início</a>
+            <a href="timeline.html">Linha do Tempo</a>
+            <a href="personalidades.html">Personalidades</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="usuario.html" class="link-ativo">Meu progresso</a>
+        </nav>
+    </header>
+
+    <main class="usuario-container">
+
+        <section class="boas-vindas">
+            <div>
+                <span class="subtitulo">ÁREA DO ESTUDANTE</span>
+                <h1>Olá, <span id="nome-usuario">estudante</span>!</h1>
+                <p>Acompanhe sua trajetória de aprendizagem pelo Atlas.</p>
+                <span id="email-usuario" class="email-usuario"></span>
+            </div>
+        </section>
+
+        <section class="secao-resumo">
+            <div class="titulo-secao">
+                <span class="subtitulo">SEU DESEMPENHO</span>
+                <h2>Visão geral</h2>
+            </div>
+
+            <div class="resumo-grid">
+
+                <article class="resumo-card">
+                    <span class="resumo-rotulo">Quizzes realizados</span>
+                    <strong id="total-tentativas">—</strong>
+                    <p>Tentativas registradas</p>
+                </article>
+
+                <article class="resumo-card">
+                    <span class="resumo-rotulo">Questões respondidas</span>
+                    <strong id="total-questoes">—</strong>
+                    <p>Total de questões concluídas</p>
+                </article>
+
+                <article class="resumo-card">
+                    <span class="resumo-rotulo">Respostas corretas</span>
+                    <strong id="total-acertos">—</strong>
+                    <p>Acertos em todos os quizzes</p>
+                </article>
+
+                <article class="resumo-card destaque">
+                    <span class="resumo-rotulo">Aproveitamento geral</span>
+                    <strong id="aproveitamento-geral">—</strong>
+                    <p>Percentual de acertos</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="secao-progresso">
+            <div class="titulo-secao">
+                <span class="subtitulo">SUA EVOLUÇÃO</span>
+                <h2>Progresso por período</h2>
+                <p>Veja seu aproveitamento nos diferentes períodos da História do Brasil.</p>
+            </div>
+
+            <div id="lista-progresso" class="lista-progresso">
+                <p class="mensagem-carregamento">Carregando seu progresso...</p>
+            </div>
+        </section>
+
+        <section class="secao-historico">
+            <div class="titulo-secao">
+                <span class="subtitulo">SUAS ATIVIDADES</span>
+                <h2>Histórico de quizzes</h2>
+                <p>Consulte as tentativas realizadas na plataforma.</p>
+            </div>
+
+            <div class="tabela-container">
+                <table class="tabela-historico">
+                    <thead>
+                        <tr>
+                            <th>Período histórico</th>
+                            <th>Data</th>
+                            <th>Acertos</th>
+                            <th>Aproveitamento</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-historico">
+                        <tr>
+                            <td colspan="4" class="mensagem-carregamento">
+                                Carregando seu histórico...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="secao-conta">
+            <div>
+                <h2>Sua conta</h2>
+                <p>Se desejar, você pode encerrar sua sessão neste dispositivo.</p>
+            </div>
+
+            <div class="acoes-conta">
+                <a href="timeline.html" class="botao-navegacao">
+                    VOLTAR À TIMELINE
+                </a>
+
+                <a href="quiz.html" class="botao-navegacao">
+                    VOLTAR AOS QUIZZES
+                </a>
+
+                <button type="button" id="botao-sair" class="botao-sair">
+                    SAIR
+                </button>
+            </div>
+        </section>
+
+        <p id="mensagem-erro" class="mensagem-erro" role="alert"></p>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Atlas — História do Brasil</p>
+    </footer>
+
+    <script src="../assets/js/usuario.js"></script>
+
+</body>
+</html>
