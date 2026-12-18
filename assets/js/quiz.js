@@ -1,5 +1,4 @@
-
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = window.ATLAS_API_URL || "http://127.0.0.1:8000";
 
 const inicioQuiz = document.getElementById("inicio-quiz");
 const areaQuestoes = document.getElementById("area-questoes");

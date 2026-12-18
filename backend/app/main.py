@@ -1,4 +1,6 @@
 
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -26,13 +28,22 @@ app = FastAPI(
 )
 
 
-# PERMISSÃO DE COMUNICAÇÃO COM O FRONTEND
+# ORIGENS AUTORIZADAS
+origens_permitidas = [
+    "http://127.0.0.1:5500",
+    "http://localhost:5500"
+]
+
+# Endereço do frontend hospedado
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    origens_permitidas.append(frontend_url.rstrip("/"))
+
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://127.0.0.1:5500",
-        "http://localhost:5500"
-    ],
+    allow_origins=origens_permitidas,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
